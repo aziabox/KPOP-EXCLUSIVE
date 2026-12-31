@@ -1,0 +1,65 @@
+---
+import Card from './Card.astro'; import Ticker from './Ticker.astro'; import Comments from './Comments.astro';
+import { all, article, byKey, fdate, picture } from '../lib/content.mjs';
+import { ARTISTS, CATS, PAGES } from '../data/registry.mjs';
+import { HOME, SEOUL } from '../data/pages.mjs';
+import { t } from '../data/ui.mjs';
+import images from '../data/images.generated.json';
+const { page } = Astro.props, { lang } = page, u = t(lang), h = HOME[lang];
+const A = (k) => article(k, lang), lead = A('bts-comeback');
+const latest = all(lang).slice(0, 6), w = u.weather;
+---
+<section class="hero">
+  <span class="hero-ko" lang="ko" aria-hidden="true">케이팝</span>
+  <div class="wrap hero-in">
+    <div class="hero-mast"><h1>{h.h1}</h1><p>{h.lead}</p></div>
+    <a class="hero-img" href={lead.url} tabindex="-1" aria-hidden="true" set:html={picture('bts-gwanghwamun-seoul', lang, { sizes: '(min-width: 900px) 56vw, 100vw', eager: true, alt: '' })} />
+    <div class="hero-tx"><p class="hero-k">{h.front}</p><h2><a href={lead.url}>{lead.h1}</a></h2><p class="hero-l" set:html={lead.desc} /><a class="btn" href={lead.url}>{u.readMore}</a></div>
+  </div>
+</section>
+<Ticker lang={lang} />
+<section class="wrap sec latest" aria-labelledby="s-l">
+  <div>
+    <h2 id="s-l" class="st">{h.latest}</h2>
+    <ol class="ll">{latest.map((a) => <li data-cat={a.cat}><time datetime={a.date}>{fdate(a.date, lang)}</time><div><h3><a href={a.url}>{a.h1}</a></h3><p class="tag"><a href={CATS[a.cat].path[lang]}>{CATS[a.cat].name[lang]}</a></p></div><a class="ll-i" href={a.url} tabindex="-1" aria-hidden="true" set:html={picture(a.cover, lang, { sizes: '160px', alt: '' })} /></li>)}</ol>
+  </div>
+  <aside class="wx js-wx" data-err={w.err} data-codes={JSON.stringify(w.codes)} aria-labelledby="wx-t">
+    <h2 id="wx-t">{w.title}</h2>
+    {[['seoul', 'Asia/Seoul', '37.5665', '126.9780', '서울'], ['paris', 'Europe/Paris', '48.8566', '2.3522', '파리']].map(([k, tz, lat, lon, ko]) => <div class="wx-c" data-lat={lat} data-lon={lon} data-tz={tz}><p class="wx-n">{w[k]} <time></time></p><p class="wx-t"><b>–</b></p><p class="wx-d">{w.loading}</p></div>)}
+    <p class="wx-s"><a href="https://open-meteo.com/" target="_blank" rel="noopener">{w.source}</a></p>
+  </aside>
+</section>
+<nav class="doors" aria-label={h.doors}>
+  {Object.entries(CATS).map(([k, c]) => <a href={c.path[lang]} data-cat={k}><span class="door-ko" lang="ko" aria-hidden="true">{c.ko}</span><span class="door-n">{c.name[lang]}</span><span class="door-r">{c.rr}</span></a>)}
+</nav>
+<section class="wrap sec" data-cat="kpop" aria-labelledby="s-k">
+  <header class="sh"><h2 id="s-k" class="st">{h.kpop}</h2><a class="more" href={CATS.kpop.path[lang]}>{u.seeAll}</a></header>
+  <div class="mosaic"><Card a={A('gen5')} size="l" lead sizes="(min-width: 900px) 55vw, 92vw" /><Card a={A('aespa')} /><Card a={A('straykids')} /><Card a={A('redred')} /><Card a={A('darkside')} /><Card a={A('hybe')} /></div>
+</section>
+<section class="artists" aria-labelledby="s-a"><div class="wrap">
+  <header class="sh"><div><h2 id="s-a" class="st">{h.artists}</h2><p>{h.artistsText}</p></div></header>
+  <ul>{ARTISTS.map(([n, ko, k, img]) => <li><a href={byKey[k].path[lang]}><Fragment set:html={picture(img, lang, { sizes: '(min-width: 900px) 24vw, 46vw', alt: '' })} /><span class="ar-n">{n}</span><span class="ar-ko" lang="ko" aria-hidden="true">{ko}</span></a></li>)}</ul>
+</div></section>
+<section class="dark" data-cat="kdrama" aria-labelledby="s-d"><div class="wrap sec">
+  <header class="sh"><div><h2 id="s-d" class="st">{h.kdrama}</h2><p>{h.kdramaText}</p></div><a class="more" href={CATS.kdrama.path[lang]}>{u.seeAll}</a></header>
+  <div class="dr"><div class="dr-img" set:html={picture('affiches-k-dramas-2026', lang, { sizes: '(min-width: 900px) 50vw, 92vw' })} /><div class="dr-l"><Card a={A('topdramas')} size="s" sizes="180px" /><Card a={A('prime')} size="s" sizes="180px" /><Card a={A('kdramaguide')} size="s" sizes="180px" /></div></div>
+</div></section>
+<div class="wrap duo">
+  <section class="sec" data-cat="fashion" aria-labelledby="s-f"><header class="sh"><h2 id="s-f" class="st">{h.fashion}</h2></header>
+    <div class="duo-img" set:html={picture('trois-amies-mode', lang, { sizes: '(min-width: 900px) 46vw, 92vw' })} /><Card a={A('ktrends')} size="s" sizes="180px" /><Card a={A('fashionguide')} size="s" sizes="180px" /><a class="more" href={CATS.fashion.path[lang]}>{u.seeAll}</a></section>
+  <section class="sec" data-cat="food" aria-labelledby="s-o"><header class="sh"><h2 id="s-o" class="st">{h.food}</h2></header>
+    <div class="duo-img" set:html={picture('tteokbokki-soju', lang, { sizes: '(min-width: 900px) 46vw, 92vw' })} /><Card a={A('food')} size="s" sizes="180px" /><Card a={A('bbq')} size="s" sizes="180px" /><a class="more" href={CATS.food.path[lang]}>{u.seeAll}</a></section>
+</div>
+<section class="reco" aria-labelledby="s-r"><div class="wrap sec">
+  <header class="sh"><div><h2 id="s-r" class="st">{h.recoTitle}</h2><p>{h.recoText}</p></div></header>
+  <div class="g4"><Card a={A('bts-why')} date={false} sizes="(min-width: 900px) 22vw, 92vw" /><Card a={A('korean')} date={false} sizes="(min-width: 900px) 22vw, 92vw" /><Card a={A('hwasa')} date={false} sizes="(min-width: 900px) 22vw, 92vw" /><Card a={A('travel')} date={false} sizes="(min-width: 900px) 22vw, 92vw" /></div>
+</div></section>
+<section class="seoul" aria-labelledby="s-s">
+  <header class="wrap sh"><div><h2 id="s-s" class="st">{h.seoul}</h2><p>{h.seoulText}</p></div><a class="more" href={byKey.travel.path[lang]}>{h.seoulCta}</a></header>
+  <div class="strip" tabindex="0" role="region" aria-label={h.seoul}>{SEOUL.map((s) => <figure><Fragment set:html={picture(s, lang, { sizes: '(min-width: 900px) 420px, 74vw' })} /><figcaption>{images[s][lang]}</figcaption></figure>)}</div>
+</section>
+<section class="wrap sec who" aria-labelledby="s-w">
+  <div class="who-l"><Fragment set:html={picture('logo-arirang', lang, { sizes: '260px' })} /><Fragment set:html={picture('taegukgi', lang, { sizes: '160px' })} /></div>
+  <div><h2 id="s-w" class="st">{h.aboutTitle}</h2><p>{h.aboutText}</p><a class="btn" href={PAGES.about[lang]}>{h.aboutCta}</a></div>
+</section>
+<Comments lang={lang} page="home" subject={u.home} />

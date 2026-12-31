@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import Home from '../components/Home.astro'; import Article from '../components/Article.astro'; import Category from '../components/Category.astro'; import Simple from '../components/Simple.astro';
+import { article, inCat, ogImage, parseFaq, renderBody, routes, typo } from '../lib/content.mjs';
+import { jsonld } from '../lib/seo.mjs';
+import { UPDATED } from '../data/registry.mjs';
+import { CATEGORY, HOME, SIMPLE } from '../data/pages.mjs';
+export function getStaticPaths() {
+  return routes().map((page) => ({ params: { path: page.path === '/' ? undefined : page.path.slice(1) }, props: { page } }));
+}
+const { page } = Astro.props, { type, key, lang } = page;
+let c, body, faq = [], a = null, image, items;
+if (type === 'home') { c = HOME[lang]; image = ogImage('bts-gwanghwamun-seoul', lang); }
+else if (type === 'category') { c = CATEGORY[key][lang]; body = renderBody(c.body, lang); faq = parseFaq(c.faq.split('\n'), lang); items = inCat(key, lang); image = ogImage(items[0].cover, lang); }
+else if (type === 'article') { a = c = article(key, lang); faq = a.faq; image = ogImage(a.cover, lang); }
+else { c = SIMPLE[type][lang]; if (c.body) body = renderBody(c.body, lang); image = ogImage(type === 'contact' ? 'bureau-ordinateur' : 'logo-kpop-exclusive', lang); }
+c = type === 'article' ? c : Object.fromEntries(Object.entries(c).map(([k, v]) => [k, typeof v === 'string' && !['body', 'faq'].includes(k) ? typo(v, lang) : v]));
+const ld = jsonld(page, { title: c.title, desc: c.desc, image, a, faq, items });
+---
+<Base page={page} title={c.title} desc={c.desc} image={image} ld={ld} cls={`p-${type} p-${key}`} article={a && { cat: a.cat, published: a.date, modified: UPDATED }}>
+  {type === 'home' && <Home page={page} />}
+  {type === 'category' && <Category page={page} c={c} body={body} faq={faq} />}
+  {type === 'article' && <Article page={page} a={a} />}
+  {['about', 'contact', 'legal', 'privacy'].includes(type) && <Simple page={page} c={c} body={body} />}
+</Base>

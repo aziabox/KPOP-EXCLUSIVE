@@ -1,0 +1,23 @@
+---
+import Crumbs from './Crumbs.astro';
+import { picture } from '../lib/content.mjs'; import { t } from '../data/ui.mjs';
+const { page, c, body } = Astro.props, { lang, type } = page, u = t(lang), f = c.form;
+---
+<header class="sp-h"><div class="wrap"><Crumbs page={page} /><h1>{c.h1}</h1><p>{c.lead}</p></div></header>
+{type === 'contact' ? (
+  <div class="wrap ct">
+    <form class="form js-form" action="https://formspree.io/f/mvzvwgda" method="POST" data-ok={u.formOk} aria-labelledby="ct-t">
+      <h2 id="ct-t">{f.title}</h2>
+      <input type="hidden" name="_subject" value={`Contact KpopExclusive (${lang})`} />
+      <p class="hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
+      <p class="f-half"><label for="t-n">{f.name}</label><input id="t-n" name="nom" required autocomplete="name" /></p>
+      <p class="f-half"><label for="t-e">{f.mail}</label><input id="t-e" type="email" name="email" required autocomplete="email" /></p>
+      <p><label for="t-s">{f.topic}</label><select id="t-s" name="sujet">{f.topics.map((x) => <option>{x}</option>)}</select></p>
+      <p><label for="t-m">{f.msg}</label><textarea id="t-m" name="message" rows="7" required></textarea></p>
+      <p class="f-end"><button class="btn" type="submit">{f.send}</button><small>{u.formPrivacy}</small></p>
+      <p class="f-status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="ct-s"><Fragment set:html={picture('bureau-ordinateur', lang, { sizes: '(min-width: 900px) 34vw, 92vw' })} />
+      <h2>{c.direct}</h2><Fragment set:html={picture('application-mail', lang, { sizes: '(min-width: 900px) 34vw, 92vw' })} /><p><a href="mailto:contact@kpopexclusive.com">contact@kpopexclusive.com</a></p><h2>{c.socials}</h2><p><a href="https://www.instagram.com/kpopexclusive_" target="_blank" rel="noopener">Instagram</a><br /><a href="https://x.com/Kpopexclusive_" target="_blank" rel="noopener">X (Twitter)</a></p></div>
+  </div>
+) : <div class="wrap"><div class="prose sp" set:html={body.html} /></div>}

@@ -1,0 +1,19 @@
+---
+import { t } from '../data/ui.mjs';
+import { picture } from '../lib/content.mjs';
+const { lang } = Astro.props, u = t(lang);
+---
+<section class="nl" aria-labelledby="nl-t">
+  <div class="nl-img" set:html={picture('neon-hangul', lang, { sizes: '(min-width: 900px) 50vw, 100vw' })} />
+  <div class="nl-tx">
+    <h2 id="nl-t">{u.nlTitle}</h2><p>{u.nlText}</p>
+    <form class="nl-form js-form" action="https://formspree.io/f/mvzvwgda" method="POST" data-ok={u.nlOk}>
+      <input type="hidden" name="_subject" value={`Newsletter KpopExclusive (${lang})`} />
+      <p class="hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
+      <label for="nl-e">{u.nlMail}</label>
+      <div class="nl-row"><input id="nl-e" type="email" name="email" required autocomplete="email" /><button class="btn" type="submit">{u.nlSend}</button></div>
+      <p class="f-status" role="status" aria-live="polite"></p>
+      <small>{u.nlNote} {u.formPrivacy}</small>
+    </form>
+  </div>
+</section>

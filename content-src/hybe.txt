@@ -1,0 +1,125 @@
+#title Affaire Bang Si-hyuk (HYBE) : où en est l'enquête ?
+#desc Accusations, interdiction de voyage, mandats rejetés, dossier transmis au parquet : le point complet sur l'affaire Bang Si-hyuk et la tournée de BTS.
+#h1 Affaire Bang Si-hyuk : le patron de HYBE, l'enquête et la tournée de BTS
+#lead En avril 2026, une question agitait les fans : l'enquête visant le fondateur de HYBE pouvait-elle faire dérailler la tournée de BTS ? Huit mois plus tard, la réponse est non. L'affaire, elle, est toujours ouverte.
+#update Cet article, publié le 21 avril 2026 alors que la police demandait un mandat d'arrêt, a été entièrement actualisé pour intégrer la suite de la procédure.
+#key
+- Bang Si-hyuk est soupçonné d'avoir trompé des investisseurs avant l'entrée en Bourse de HYBE en 2020. Il conteste ces accusations.
+- Le parquet a rejeté deux demandes de mandat d'arrêt, en avril et en mai 2026.
+- La police a transmis le dossier au parquet le 3 septembre 2026, sans détention.
+- Il a été entendu par les procureurs fin décembre 2026. À cette date, aucune mise en accusation n'a été annoncée.
+- La tournée ARIRANG de BTS s'est déroulée normalement.
+#body
+Avant de commencer, un rappel essentiel : **Bang Si-hyuk n'a été condamné pour aucun des faits évoqués ici**. Il s'agit d'une enquête en cours, et HYBE rejette l'ensemble des accusations.
+
+## Que reproche-t-on au fondateur de HYBE ?
+
+L'affaire porte sur l'entrée en Bourse de l'agence, en **octobre 2020**. Selon les enquêteurs, des investisseurs de la première heure auraient été amenés à croire, en 2019, qu'aucune introduction n'était prévue. Ils auraient alors cédé leurs actions à des fonds liés à des proches de la direction, avant que le titre ne s'envole.
+
+La police estime que ce montage a pu générer des gains illicites. Le montant évoqué a évolué avec l'enquête : environ 190 milliards de wons au printemps, puis **263,1 milliards de wons** au moment de la transmission du dossier. Le texte visé est la loi coréenne sur les marchés de capitaux.
+
+![[bang-si-hyuk-portrait|Bang Si-hyuk, fondateur de Big Hit Entertainment et président de HYBE.]]
+
+## La chronologie complète
+
+- **Août 2025** : interdiction de quitter le territoire sud-coréen.
+- **20-21 avril 2026** : la presse révèle une lettre de l'ambassade des États-Unis demandant de la souplesse pour permettre à des dirigeants de HYBE de voyager. Le lendemain, la police demande un mandat d'arrêt.
+- **24 avril 2026** : le parquet rejette la demande, jugeant les motifs de détention insuffisamment établis.
+- **Mai 2026** : une seconde demande est également rejetée.
+- **3 septembre 2026** : après une vingtaine de mois d'investigation, la police transmet au parquet du district sud de Séoul les dossiers de Bang Si-hyuk et de quatre autres personnes, sans détention.
+- **Fin décembre 2026** : il est entendu comme suspect par les procureurs.
+
+## Le mystère de la lettre américaine
+
+C'est l'épisode qui a donné à l'affaire sa dimension diplomatique. D'après la presse coréenne, l'ambassade des États-Unis à Séoul a adressé un courrier au chef par intérim de la police nationale pour demander qu'on facilite les déplacements de responsables de HYBE, en lien avec des événements organisés sur le sol américain. HYBE a déclaré ne pas avoir sollicité cette intervention.
+
+La démarche n'a visiblement pas suffi : la demande de mandat est tombée dans la foulée.
+
+## La tournée de BTS a-t-elle été menacée ?
+
+C'était l'inquiétude des ARMY, et elle était légitime. Dans les faits, l'ARIRANG World Tour a traversé l'Asie, l'Amérique du Nord, l'Europe et l'Amérique latine sans annulation liée à l'affaire. Billboard l'a classée première tournée de l'année. Un patron d'agence n'est pas sur scène, et les équipes de production travaillent bien au-delà d'une seule personne.
+
+## Ce qui peut se passer maintenant
+
+La balle est dans le camp du parquet, qui dispose de trois options : engager des poursuites, demander un complément d'enquête ou classer le dossier. Aucun calendrier officiel n'a été communiqué.
+
+Pour HYBE, l'enjeu dépasse son président. L'entreprise gère BTS, SEVENTEEN, TOMORROW X TOGETHER, ENHYPEN, LE SSERAFIM ou encore [CORTIS](art:cortis), et sort à peine de [son long conflit avec NewJeans](art:newjeans). Sa crédibilité auprès des investisseurs se joue aussi là.
+
+Nous mettrons cet article à jour à chaque étape importante. Quel regard portez-vous sur cette affaire ? Les commentaires sont ouverts, dans le respect de la présomption d'innocence.
+#faq
+? Bang Si-hyuk a-t-il été arrêté ?
+= Non. Le parquet a rejeté les deux demandes de mandat d'arrêt déposées par la police en avril et en mai 2026.
+? De quoi est accusé le président de HYBE ?
+= Il est soupçonné d'avoir trompé des actionnaires sur les projets d'entrée en Bourse de HYBE, en violation de la loi sur les marchés de capitaux. Il conteste les faits et aucune condamnation n'a été prononcée.
+? L'affaire a-t-elle perturbé la tournée de BTS ?
+= Non. L'ARIRANG World Tour s'est poursuivi en 2026 sans annulation liée à cette enquête.
+? Où en est la procédure fin 2026 ?
+= Le dossier est entre les mains du parquet du district sud de Séoul depuis le 3 septembre 2026. Bang Si-hyuk a été entendu fin décembre.
+#src
+AP / ABC News — le parquet rejette la demande de mandat | https://abcnews.com/business/wirestory/south-korean-prosecutors-deny-police-request-arrest-warrant-132339136
+The Korea Times — l'exception demandée pour un voyage aux États-Unis | https://www.koreatimes.co.kr/southkorea/law-crime/20260420/exception-sought-for-hybe-chairmans-us-trip-despite-travel-ban-report
+The Korea Times — le dossier arrive au parquet | https://www.koreatimes.co.kr/entertainment/k-pop/20260907/cover-story-bang-si-hyuk-case-reaches-prosecutors-whats-next-for-hybe-chairman
+Sports Kyunghyang — audition au parquet, décembre 2026 | https://sports.khan.co.kr/en/article/202612281610007
+=====EN
+#title Bang Si-hyuk Case: HYBE Chairman, Travel Ban & BTS Tour
+#desc Allegations, travel ban, rejected warrants, referral to prosecutors: a clear, up-to-date timeline of the Bang Si-hyuk case and what it meant for BTS.
+#h1 The Bang Si-hyuk case: HYBE's chairman, the travel ban and the BTS tour
+#lead In April 2026, fans had one question: could the investigation into HYBE's founder derail the BTS tour? Eight months later the answer is no. The case itself, however, is still open.
+#update First published on 21 April 2026, as police were seeking an arrest warrant, this article has been fully updated to cover what happened next.
+#key
+- Bang Si-hyuk is suspected of misleading investors ahead of HYBE's 2020 stock market listing. He denies wrongdoing.
+- Prosecutors rejected two arrest warrant requests, in April and May 2026.
+- Police referred the case to prosecutors on 3 September 2026, without detention.
+- He was questioned by prosecutors in late December 2026. No indictment had been announced at that point.
+- BTS's ARIRANG tour went ahead as planned.
+#body
+One essential point before we start: **Bang Si-hyuk has not been convicted of any of the matters described here**. This is an ongoing case, and HYBE rejects all the allegations.
+
+## What is HYBE's founder accused of?
+
+The case concerns the agency's listing in **October 2020**. According to investigators, early investors were led to believe in 2019 that no listing was planned. They allegedly sold their shares to funds linked to people close to management before the stock took off.
+
+Police believe the arrangement may have produced illicit gains. The amount cited has shifted with the investigation: around 190 billion won in the spring, then **263.1 billion won** when the case was handed over. The law at issue is Korea's Capital Markets Act.
+
+![[bang-si-hyuk-portrait|Bang Si-hyuk, founder of Big Hit Entertainment and chairman of HYBE.]]
+
+## The full timeline
+
+- **August 2025**: banned from leaving South Korea.
+- **20-21 April 2026**: the press reveals a letter from the US Embassy asking for flexibility so HYBE executives could travel. The next day, police request an arrest warrant.
+- **24 April 2026**: prosecutors reject the request, finding the grounds for detention insufficiently substantiated.
+- **May 2026**: a second request is also turned down.
+- **3 September 2026**: after roughly twenty months of investigation, police refer Bang and four others to the Seoul Southern District Prosecutors' Office, without detention.
+- **Late December 2026**: prosecutors question him as a suspect.
+
+## The American letter
+
+This is the episode that gave the case a diplomatic edge. According to Korean media, the US Embassy in Seoul wrote to the acting head of the national police asking for travel by HYBE executives to be made easier, in connection with events held in the United States. HYBE said it had not requested the intervention.
+
+It clearly did not settle the matter: the warrant request came straight afterwards.
+
+## Was the BTS tour ever at risk?
+
+That was ARMY's worry, and it was a fair one. In practice, the ARIRANG World Tour crossed Asia, North America, Europe and Latin America with no cancellation linked to the case, and Billboard ranked it the top tour of the year. An agency boss is not on stage, and production teams reach far beyond one person.
+
+## What could happen next
+
+The ball is in the prosecutors' court. They can bring charges, ask for further investigation or drop the case. No official timetable has been given.
+
+For HYBE, the stakes go beyond its chairman. The company manages BTS, SEVENTEEN, TOMORROW X TOGETHER, ENHYPEN, LE SSERAFIM and [CORTIS](art:cortis), and is only just emerging from [its long conflict with NewJeans](art:newjeans). Its credibility with investors is on the line too.
+
+We will update this article at every major step. What is your take? Comments are open, with due respect for the presumption of innocence.
+#faq
+? Was Bang Si-hyuk arrested?
+= No. Prosecutors rejected both arrest warrant requests filed by police in April and May 2026.
+? What is the HYBE chairman accused of?
+= He is suspected of misleading shareholders about HYBE's listing plans, in breach of the Capital Markets Act. He denies the allegations and has not been convicted.
+? Did the case disrupt the BTS tour?
+= No. The ARIRANG World Tour continued throughout 2026 with no cancellation linked to the investigation.
+? Where does the case stand at the end of 2026?
+= It has been with the Seoul Southern District Prosecutors' Office since 3 September 2026. Bang Si-hyuk was questioned in late December.
+#src
+AP / ABC News — prosecutors reject the warrant request | https://abcnews.com/business/wirestory/south-korean-prosecutors-deny-police-request-arrest-warrant-132339136
+The Korea Times — exception sought for a US trip | https://www.koreatimes.co.kr/southkorea/law-crime/20260420/exception-sought-for-hybe-chairmans-us-trip-despite-travel-ban-report
+The Korea Times — the case reaches prosecutors | https://www.koreatimes.co.kr/entertainment/k-pop/20260907/cover-story-bang-si-hyuk-case-reaches-prosecutors-whats-next-for-hybe-chairman
+Sports Kyunghyang — questioned by prosecutors, December 2026 | https://sports.khan.co.kr/en/article/202612281610007

@@ -1,0 +1,16 @@
+---
+import { picture, fdate } from '../lib/content.mjs';
+import { CATS } from '../data/registry.mjs';
+import { t } from '../data/ui.mjs';
+const { a, size = 'm', h = 'h3', sizes = '(min-width: 900px) 30vw, (min-width: 600px) 45vw, 92vw', lead = false, date = true } = Astro.props;
+const H = h;
+---
+<article class={`card card-${size}`} data-cat={a.cat}>
+  <a class="card-img" href={a.url} tabindex="-1" aria-hidden="true" set:html={picture(a.cover, a.lang, { sizes, alt: '' })} />
+  <div class="card-tx">
+    <p class="tag"><a href={CATS[a.cat].path[a.lang]}>{CATS[a.cat].name[a.lang]}</a></p>
+    <H class="card-h"><a href={a.url}>{a.h1}</a></H>
+    {lead && <p class="card-lead" set:html={a.desc} />}
+    {date && <p class="meta"><time datetime={a.date}>{fdate(a.date, a.lang)}</time> · {a.minutes} {t(a.lang).read}</p>}
+  </div>
+</article>

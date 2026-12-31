@@ -1,0 +1,231 @@
+#title Visiter la Corée du Sud : incontournables et lieux secrets
+#desc Séoul, Busan, Daegu et 5 quartiers hors des foules : itinéraire de 10 jours, saisons, transports et formalités pour visiter la Corée du Sud en 2026-2027.
+#h1 Visiter la Corée du Sud : le guide ultime des incontournables et des hidden spots
+#lead On y va pour un concert, un drama ou un bol de nouilles, et l'on revient avec l'envie de repartir. Trois villes, cinq adresses à l'écart et un itinéraire de dix jours pour préparer votre voyage.
+#update Formalités, transports et accès au mont Bugaksan vérifiés en décembre 2026.
+#key
+- Pour un premier voyage : Séoul, Busan et une étape à Daegu ou Gyeongju.
+- Les meilleures saisons : avril-mai et octobre-novembre.
+- L'exemption de K-ETA est prolongée jusqu'au 31 décembre 2027 pour 22 pays et territoires.
+- Le KTX relie Séoul à Busan en environ 2 h 30.
+#body
+La Corée du Sud a la taille du Portugal et l'énergie d'un continent. On y passe d'un palais du XIVe siècle à un café installé dans une aciérie en vingt minutes de métro. Voici comment en profiter sans courir.
+
+## Les trois villes à voir absolument
+
+### Séoul, l'énergie sans fin
+
+Dix millions d'habitants, des montagnes en pleine ville et des nuits qui ne finissent pas. Commencez par le palais **Gyeongbokgung** et la porte Gwanghwamun, celle où [BTS a fait son retour](art:bts-comeback) en mars 2026. Poursuivez vers Bukchon, puis finissez à Euljiro, dans une ruelle de néons.
+
+**Le bon plan :** entrée gratuite dans les palais royaux si vous portez un hanbok.
+
+![[ruelle-neon-seoul|Une ruelle de Séoul à la nuit tombée : la ville change de visage après vingt heures.]]
+
+### Busan, la ville qui se jette dans la mer
+
+Plages, marché aux poissons de Jagalchi, village coloré de **Gamcheon**. Au nord-est de la ville, le temple **Haedong Yonggungsa** est l'un des rares du pays construits face aux vagues.
+
+**Le bon plan :** les petites cabines du Sky Capsule longent la côte à Haeundae. Réservez à l'avance.
+
+### Daegu, l'authentique
+
+Moins visitée, plus populaire, elle vit au rythme du **marché de Seomun**, l'un des plus grands du pays. Au printemps, le parc E-World, au pied de la tour 83, se couvre de cerisiers.
+
+**Le bon plan :** venez le ventre vide au marché de nuit, et vérifiez ses jours d'ouverture.
+
+## Cinq lieux à Séoul pour fuir la foule
+
+### 1. Seorae Maeul, le petit Paris
+
+![[seorae-maeul-petit-paris|Seorae Maeul, le quartier français de Séoul.]]
+
+Le quartier de la communauté française, près de Banpo. Boulangeries, petits restaurants et un parc Montmartre où l'on croise, c'est la légende du quartier, des lapins.
+
+### 2. Mullae-dong, l'art et l'acier
+
+![[mullae-dong|À Mullae, ateliers de métal et galeries se partagent les mêmes rues.]]
+
+Le jour, on soude. Le soir, on expose et on trinque. Demandez avant de photographier les artisans au travail.
+
+### 3. La muraille et le mont Bugaksan
+
+![[forteresse-de-seoul|Le long de la muraille de Séoul, la ville se découvre d'en haut.]]
+
+Longtemps interdit, le mont Bugaksan a terminé sa réouverture le **17 octobre 2026**, près de soixante ans après sa fermeture. Le réseau de sentiers compte 6,5 km, avec vue sur le palais et les tours du centre. Emportez de l'eau et de bonnes chaussures.
+
+### 4. Seochon, le village tranquille
+
+![[seochon-marche|Seochon, à l'ouest du palais Gyeongbokgung.]]
+
+De l'autre côté du palais, à l'écart de Bukchon : librairies, maisons de thé et le marché de Tongin. On vient y flâner sans programme.
+
+### 5. La forêt de la ligne Gyeongui
+
+![[gyeongui-line-forest-park|Le parc de la ligne Gyeongui, une ancienne voie ferrée devenue promenade.]]
+
+Une ancienne voie ferrée transformée en parc linéaire. Le tronçon de Yeonnam-dong, surnommé « Yeontral Park », est parfait pour un pique-nique au coucher du soleil.
+
+## Un itinéraire de dix jours
+
+@table Jours|Étape|À faire
+1 à 4|Séoul|Palais, Bukchon et Seochon, Seongsu, muraille
+5|Excursion|Forteresse de Suwon ou visite de la DMZ
+6|Daegu|Marché de Seomun, vieille ville
+7|Gyeongju|Tumulus royaux, temple Bulguksa
+8 à 9|Busan|Gamcheon, Haedong Yonggungsa, Haeundae
+10|Séoul|Derniers achats et départ
+@end
+
+## Préparer son voyage
+
+### Formalités
+
+Les autorités coréennes ont prolongé jusqu'au **31 décembre 2027** l'exemption de K-ETA, l'autorisation électronique de voyage, pour 22 pays et territoires. La France et la Belgique en faisaient partie. Vérifiez votre nationalité sur le [site officiel de la K-ETA](https://www.k-eta.go.kr/) avant de réserver. Sans K-ETA, il faut remplir une carte d'arrivée, possible en ligne.
+
+### Quand partir ?
+
+- **Avril-mai** : cerisiers et températures douces.
+- **Octobre-novembre** : érables flamboyants, ciel limpide.
+- **Juillet-août** : chaud, humide et pluvieux.
+- **Décembre-février** : froid sec, lumières et ski.
+
+Évitez de circuler pendant Seollal et Chuseok, les deux grandes fêtes : les trains sont pris d'assaut.
+
+### Se déplacer
+
+Le **KTX** relie Séoul à Busan en deux heures et demie environ. En ville, achetez une carte **T-money**. Pour vous orienter, installez Naver Map ou KakaoMap, bien plus fiables sur place que les cartes habituelles, et Papago pour traduire.
+
+### Le budget
+
+Comptez large pour l'hébergement à Séoul au printemps. On mange en revanche très bien pour peu : un gimbap, un bol de nouilles au marché, un déjeuner de cantine. Notre [guide du hansik](art:food) vous aidera à choisir.
+
+La Corée récompense ceux qui ralentissent. Laissez une après-midi vide dans votre planning, prenez une sortie de métro au hasard, et racontez-nous ce que vous avez trouvé.
+#faq
+? Quelle est la meilleure période pour visiter la Corée du Sud ?
+= Avril-mai pour les cerisiers et octobre-novembre pour les couleurs d'automne.
+? Faut-il un visa pour aller en Corée du Sud ?
+= Les voyageurs français et belges n'en ont généralement pas besoin pour un court séjour touristique. L'exemption de K-ETA court jusqu'au 31 décembre 2027. Vérifiez toujours sur le site officiel.
+? Combien de jours faut-il pour visiter la Corée ?
+= Dix jours permettent de découvrir Séoul, Busan et une ville historique. Une semaine suffit pour Séoul et une excursion.
+? Faut-il parler coréen pour voyager en Corée ?
+= Non. La signalétique est souvent traduite en anglais et Papago aide beaucoup. Quelques mots de politesse font toujours plaisir.
+#src
+Visas News — l'exemption de K-ETA prolongée | https://visasnews.com/en/south-korea-extends-k-eta-exemption-through-the-end-of-2027/
+The Star — la réouverture du mont Bugaksan | https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/16/seoul-mountain-trail-behind-the-presidential-blue-house-reopens-after-being-closed-for-nearly-60-years
+VisitKorea — site officiel du tourisme | https://english.visitkorea.or.kr/
+=====EN
+#title Visiting South Korea: Must-See Cities and Hidden Spots
+#desc Seoul, Busan, Daegu and five places away from the crowds: a 10-day itinerary, seasons, transport and entry rules for visiting South Korea in 2026-27.
+#h1 Visiting South Korea: the ultimate guide to must-see cities and hidden spots
+#lead You go for a concert, a drama or a bowl of noodles, and come home already wanting to return. Three cities, five quieter addresses and a ten-day itinerary to plan your trip.
+#update Entry rules, transport and access to Mount Bugaksan checked in December 2026.
+#key
+- For a first trip: Seoul, Busan and a stop in Daegu or Gyeongju.
+- Best seasons: April-May and October-November.
+- The K-ETA exemption has been extended to 31 December 2027 for 22 countries and territories.
+- The KTX links Seoul and Busan in about two and a half hours.
+#body
+South Korea is the size of Portugal with the energy of a continent. You can go from a fourteenth-century palace to a café inside an old steelworks in twenty minutes by metro. Here is how to enjoy it without rushing.
+
+## The three cities to see
+
+### Seoul, energy without end
+
+Close to ten million people, mountains inside the city and nights that never finish. Start with **Gyeongbokgung Palace** and Gwanghwamun, the gate where [BTS made their return](art:bts-comeback) in March 2026. Carry on to Bukchon, then end up in Euljiro, down an alley of neon signs.
+
+**Good to know:** entry to the royal palaces is free if you wear a hanbok.
+
+![[ruelle-neon-seoul|A Seoul alley after dark: the city changes face after eight in the evening.]]
+
+### Busan, the city that tumbles into the sea
+
+Beaches, Jagalchi fish market, the colourful village of **Gamcheon**. To the north-east, **Haedong Yonggungsa** is one of the few temples in the country built facing the waves.
+
+**Good to know:** the little Sky Capsule cabins run along the coast at Haeundae. Book ahead.
+
+### Daegu, the real deal
+
+Less visited and more down-to-earth, it lives to the rhythm of **Seomun Market**, one of the largest in the country. In spring, E-World park, at the foot of 83 Tower, is covered in cherry blossom.
+
+**Good to know:** arrive hungry at the night market, and check which days it opens.
+
+## Five places in Seoul to escape the crowds
+
+### 1. Seorae Maeul, Little Paris
+
+![[seorae-maeul-petit-paris|Seorae Maeul, Seoul's French quarter.]]
+
+Home to the French community, near Banpo. Bakeries, small restaurants and a Montmartre Park where, so local legend has it, you may bump into rabbits.
+
+### 2. Mullae-dong, art and steel
+
+![[mullae-dong|In Mullae, metal workshops and galleries share the same streets.]]
+
+By day, people weld. By night, they exhibit and raise a glass. Ask before photographing the craftspeople at work.
+
+### 3. The city wall and Mount Bugaksan
+
+![[forteresse-de-seoul|Along the Seoul City Wall, the city reveals itself from above.]]
+
+Long off-limits, Mount Bugaksan completed its reopening on **17 October 2026**, nearly sixty years after it was closed. The network of trails covers 6.5 km, with views over the palace and downtown towers. Bring water and good shoes.
+
+### 4. Seochon, the quiet village
+
+![[seochon-marche|Seochon, west of Gyeongbokgung Palace.]]
+
+On the other side of the palace, away from Bukchon: bookshops, tea houses and Tongin Market. Come and wander without a plan.
+
+### 5. Gyeongui Line Forest Park
+
+![[gyeongui-line-forest-park|Gyeongui Line Forest Park, a former railway turned promenade.]]
+
+A disused railway transformed into a linear park. The Yeonnam-dong stretch, nicknamed "Yeontral Park", is perfect for a sunset picnic.
+
+## A ten-day itinerary
+
+@table Days|Stop|What to do
+1 to 4|Seoul|Palaces, Bukchon and Seochon, Seongsu, city wall
+5|Day trip|Suwon fortress or a DMZ tour
+6|Daegu|Seomun Market, old town
+7|Gyeongju|Royal tombs, Bulguksa Temple
+8 to 9|Busan|Gamcheon, Haedong Yonggungsa, Haeundae
+10|Seoul|Last shopping and departure
+@end
+
+## Planning your trip
+
+### Entry rules
+
+The Korean authorities have extended until **31 December 2027** the exemption from K-ETA, the electronic travel authorisation, for 22 countries and territories. They include the UK, the US, Canada and Australia. Check your nationality on the [official K-ETA website](https://www.k-eta.go.kr/) before booking. Without a K-ETA, you need to complete an arrival card, which can be done online.
+
+### When to go
+
+- **April-May**: cherry blossom and mild temperatures.
+- **October-November**: blazing maples and clear skies.
+- **July-August**: hot, humid and rainy.
+- **December-February**: dry cold, lights and skiing.
+
+Avoid travelling during Seollal and Chuseok, the two major holidays: trains sell out.
+
+### Getting around
+
+The **KTX** links Seoul and Busan in about two and a half hours. In town, buy a **T-money** card. To find your way, install Naver Map or KakaoMap, far more reliable locally than the usual maps, and Papago for translation.
+
+### Budget
+
+Allow plenty for accommodation in Seoul in spring. Eating well, on the other hand, costs little: a gimbap, a bowl of noodles at the market, a canteen lunch. Our [hansik guide](art:food) will help you choose.
+
+Korea rewards those who slow down. Leave an afternoon empty in your schedule, take a metro exit at random, and tell us what you found.
+#faq
+? What is the best time to visit South Korea?
+= April-May for cherry blossom and October-November for autumn colours.
+? Do I need a visa for South Korea?
+= Travellers from the UK, US, Canada and Australia generally don't for a short tourist stay, and the K-ETA exemption runs until 31 December 2027. Always check the official website.
+? How many days do you need in South Korea?
+= Ten days let you discover Seoul, Busan and a historic city. A week is enough for Seoul and one day trip.
+? Do I need to speak Korean to travel in Korea?
+= No. Signs are often translated into English and Papago helps a lot. A few polite words are always appreciated.
+#src
+Visas News — the K-ETA exemption extended | https://visasnews.com/en/south-korea-extends-k-eta-exemption-through-the-end-of-2027/
+The Star — Mount Bugaksan reopens | https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/16/seoul-mountain-trail-behind-the-presidential-blue-house-reopens-after-being-closed-for-nearly-60-years
+VisitKorea — official tourism website | https://english.visitkorea.or.kr/

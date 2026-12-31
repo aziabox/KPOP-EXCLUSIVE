@@ -1,0 +1,10 @@
+---
+import { t } from '../data/ui.mjs';
+import { inline } from '../lib/content.mjs';
+const { faq, lang } = Astro.props;
+---
+{faq.length > 0 && (
+  <section class="faq" aria-labelledby="faq"><h2 id="faq">{t(lang).faq}</h2>
+    {faq.map((f, i) => <details open={i === 0}><summary><h3>{f.q}</h3></summary><p set:html={inline(f.a, lang)} /></details>)}
+  </section>
+)}

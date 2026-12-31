@@ -1,0 +1,22 @@
+---
+import { t } from '../data/ui.mjs';
+import comments from '../data/comments.json';
+import { fdate } from '../lib/content.mjs';
+const { lang, page, subject } = Astro.props, u = t(lang), list = comments[page] || [];
+---
+<section class="comments" aria-labelledby="com-t">
+  <div class="com-in">
+    <div><h2 id="com-t">{u.comTitle}</h2><p>{u.comText}</p></div>
+    <form class="form js-form" action="https://formspree.io/f/mvzvwgda" method="POST" data-ok={u.formOk}>
+      <input type="hidden" name="_subject" value={`Commentaire (${lang}) : ${subject}`} />
+      <input type="hidden" name="page" value={page} />
+      <p class="hp" aria-hidden="true"><label>Ne pas remplir <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
+      <p class="f-half"><label for="c-n">{u.comName}</label><input id="c-n" name="pseudo" required autocomplete="nickname" maxlength="60" /></p>
+      <p class="f-half"><label for="c-e">{u.comMail}</label><input id="c-e" type="email" name="email" required autocomplete="email" /></p>
+      <p><label for="c-m">{u.comMsg}</label><textarea id="c-m" name="commentaire" rows="5" required maxlength="3000"></textarea></p>
+      <p class="f-end"><button class="btn" type="submit">{u.comSend}</button><small>{u.formPrivacy}</small></p>
+      <p class="f-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+  {list.length > 0 && <div class="com-list"><h3>{u.comList}</h3>{list.map((c) => <article><p><b>{c.name}</b> · <time datetime={c.date}>{fdate(c.date, lang)}</time></p><p>{c.text}</p></article>)}</div>}
+</section>

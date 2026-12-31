@@ -1,0 +1,171 @@
+#title BBQ coréen et ligne : se régaler sans culpabiliser
+#desc Viandes maigres, ssam, banchan, sauces et boissons : comment composer un barbecue coréen léger et généreux, sans promesse miracle ni frustration.
+#h1 BBQ coréen et perte de poids : se régaler tout l'été sans culpabiliser
+#lead Bonne nouvelle : le barbecue coréen se prête très bien à un repas équilibré. Mauvaise nouvelle : aucun aliment ne « brûle les graisses », pas même le kimchi. Entre les deux, il y a beaucoup de plaisir, et quelques astuces.
+#update Conseils revus en décembre 2026 : les promesses de type « ventre plat » ou « détox » ont été retirées, faute de preuves.
+#key
+- Le secret, c'est la proportion : beaucoup de légumes, une portion raisonnable de viande.
+- Bœuf maigre, poulet et fruits de mer sont les choix les plus légers.
+- Le ssam, une bouchée dans une feuille de salade, remplace facilement une partie du riz.
+- Les sauces et l'alcool pèsent souvent plus que la viande dans le bilan.
+#body
+Un **barbecue coréen** ne ressemble pas à nos grillades d'été. On cuit de petites tranches au centre de la table, on les enveloppe de verdure, on picore dix petits plats. On mange lentement, on parle beaucoup. C'est déjà la moitié du secret.
+
+## Quelles viandes choisir ?
+
+- **Le bulgogi** : du bœuf en fines tranches, mariné au soja, à l'ail et à la poire. Choisissez un morceau maigre, comme le rumsteck, et limitez le sucre de la marinade.
+- **Le poulet** : filet ou haut de cuisse sans peau, mariné au gochujang.
+- **Les fruits de mer** : crevettes, calamars, coquillages. Rapides à cuire, délicieux au citron.
+- **Le tofu ferme et les champignons** : les pleurotes royaux grillés ont un moelleux étonnant.
+
+Et le **samgyeopsal**, la poitrine de porc ? C'est un morceau gras, et c'est pour cela qu'on l'aime. Gardez-le, mais en portion plaisir, entouré de légumes.
+
+![[barbecue-coreen-table|Une plaque au centre, des légumes tout autour : le barbecue coréen est un repas à partager.]]
+
+## Le ssam, l'art de la bouchée verte
+
+Prenez une feuille de laitue ou de périlla. Déposez un morceau de viande, un peu de riz, une lamelle d'ail, une pointe de *ssamjang*. Refermez, mangez en une bouchée. C'est frais, c'est croquant, et cela fait naturellement monter la part de légumes du repas.
+
+## Les banchan, vos meilleurs alliés
+
+1. **Le kimchi** : croquant, acide, plein de caractère. Peu calorique, mais salé.
+2. **Le musaengchae** : salade de radis blanc relevée, idéale entre deux bouchées de viande.
+3. **Le kongnamul** : pousses de soja au sésame.
+4. **Le sigeumchi namul** : épinards à l'ail et au sésame.
+5. **Le pajeori** : salade de ciboule, la compagne classique du porc grillé.
+
+## Trois habitudes qui changent tout
+
+### Commencer par les légumes
+
+Quelques banchan avant la première tranche de viande, et l'on aborde la suite avec moins d'urgence.
+
+### Doser les sauces
+
+Le ssamjang et les marinades cachent du sucre et du sel. Une pointe suffit. Le mélange sel, poivre et huile de sésame est délicieux, à utiliser du bout de la viande.
+
+### Penser aux boissons
+
+Le soju et la bière ajoutent vite des calories. Le **boricha**, thé d'orge servi glacé, est la boisson que l'on trouve partout en Corée : pas de sucre, pas de caféine, un goût de grillé qui va avec tout.
+
+## Une assiette type
+
+@table Élément|Repère pour une personne
+Viande maigre ou poisson|120 à 150 g crus
+Légumes et banchan|La moitié de l'assiette
+Riz|Un petit bol, ou moins avec du ssam
+Sauce|Une cuillère à soupe
+Boisson|Eau ou thé d'orge
+@end
+
+Ces repères sont indicatifs. Les besoins varient d'une personne à l'autre : en cas de problème de santé ou d'objectif précis, parlez-en à un professionnel.
+
+## Grillez sainement, grillez sereinement
+
+- Évitez de carboniser la viande : retirez les parties noircies.
+- Utilisez des pinces différentes pour le cru et le cuit.
+- Aérez bien, ou installez-vous dehors. N'utilisez jamais un barbecue à charbon à l'intérieur.
+
+## Et les idoles dans tout ça ?
+
+On lit souvent que tel régime serait « le secret des idoles ». Nous préférons ne pas relayer ces recettes : [plusieurs artistes ont raconté](art:darkside) ce que les privations leur avaient coûté. Leur meilleur conseil tient en peu de mots : mangez.
+
+Le barbecue coréen n'est pas un régime, c'est mieux que cela. C'est une façon d'être à table. Pour les recettes et les plats d'accompagnement, passez par [notre guide du hansik](art:food). Et vous, plutôt bœuf mariné ou champignons grillés ?
+#faq
+? Le barbecue coréen fait-il grossir ?
+= Pas en soi. Tout dépend des morceaux choisis, des quantités, des sauces et de l'alcool. Avec beaucoup de légumes, le repas peut être équilibré.
+? Quelle est la viande la plus maigre pour un BBQ coréen ?
+= Le filet de poulet et les fruits de mer, suivis des morceaux de bœuf maigres comme le rumsteck.
+? Le kimchi fait-il maigrir ?
+= Aucun aliment ne fait maigrir à lui seul. Des études observent des effets modestes, d'autres aucun. Il est peu calorique mais assez salé.
+? Par quoi remplacer le riz ?
+= Par des feuilles de laitue ou de périlla, en ssam. Vous pouvez aussi garder une petite portion de riz.
+#src
+News-Medical — kimchi fermenté, un essai clinique | https://www.news-medical.net/news/20241122/Fermented-kimchi-may-help-combat-obesity-by-regulating-gut-microbiota.aspx
+Medical News Today — ce que l'on sait du kimchi | https://www.medicalnewstoday.com/amp/articles/three-servings-of-kimchi-per-day-may-lower-obesity-risk
+=====EN
+#title Korean BBQ and Weight Loss: Guilt-Free Summer Grilling
+#desc Lean cuts, ssam, banchan, sauces and drinks: how to put together a light yet generous Korean barbecue, with no miracle promises and no frustration.
+#h1 Korean BBQ and weight loss: the secret to guilt-free summer grilling
+#lead The good news: Korean barbecue lends itself beautifully to a balanced meal. The bad news: no food "burns fat", not even kimchi. In between, there is plenty of pleasure and a few good tricks.
+#update Advice revised in December 2026: "flat stomach" and "detox" promises have been removed for lack of evidence.
+#key
+- The secret is proportion: lots of vegetables, a sensible portion of meat.
+- Lean beef, chicken and seafood are the lightest choices.
+- Ssam, a mouthful wrapped in a lettuce leaf, easily replaces some of the rice.
+- Sauces and alcohol often weigh more in the balance than the meat.
+#body
+A **Korean barbecue** is nothing like a typical summer cookout. Small slices cook in the middle of the table, you wrap them in greens and pick at ten little dishes. You eat slowly and talk a lot. That is already half the secret.
+
+## Which meats should you choose?
+
+- **Bulgogi**: thinly sliced beef marinated in soy, garlic and pear. Pick a lean cut such as rump and go easy on the sugar in the marinade.
+- **Chicken**: skinless breast or thigh, marinated in gochujang.
+- **Seafood**: prawns, squid, shellfish. Quick to cook and delicious with lemon.
+- **Firm tofu and mushrooms**: grilled king oyster mushrooms are surprisingly tender.
+
+What about **samgyeopsal**, pork belly? It is a fatty cut, which is exactly why we love it. Keep it, but as a treat-sized portion surrounded by vegetables.
+
+![[barbecue-coreen-table|A grill in the middle, vegetables all around: Korean barbecue is a meal for sharing.]]
+
+## Ssam, the art of the green mouthful
+
+Take a lettuce or perilla leaf. Add a piece of meat, a little rice, a slice of garlic and a dab of *ssamjang*. Fold it up and eat it in one bite. It is fresh, it is crunchy, and it naturally raises the share of vegetables in the meal.
+
+## Banchan, your best allies
+
+1. **Kimchi**: crunchy, sour, full of character. Low in calories, but salty.
+2. **Musaengchae**: spicy white radish salad, ideal between bites of meat.
+3. **Kongnamul**: bean sprouts with sesame.
+4. **Sigeumchi namul**: spinach with garlic and sesame.
+5. **Pajeori**: spring onion salad, the classic companion to grilled pork.
+
+## Three habits that change everything
+
+### Start with vegetables
+
+A few banchan before the first slice of meat, and you approach the rest with less urgency.
+
+### Measure your sauces
+
+Ssamjang and marinades hide sugar and salt. A dab is enough. The mix of salt, pepper and sesame oil is delicious; just dip the edge.
+
+### Think about drinks
+
+Soju and beer add calories quickly. **Boricha**, barley tea served ice-cold, is the drink you find everywhere in Korea: no sugar, no caffeine and a toasted flavour that goes with everything.
+
+## A sample plate
+
+@table Element|Guide for one person
+Lean meat or fish|120 to 150 g raw
+Vegetables and banchan|Half the plate
+Rice|A small bowl, or less with ssam
+Sauce|One tablespoon
+Drink|Water or barley tea
+@end
+
+These are rough guides. Needs vary from person to person: if you have a health condition or a specific goal, talk to a professional.
+
+## Grill well, grill safely
+
+- Avoid charring the meat, and trim any blackened parts.
+- Use separate tongs for raw and cooked food.
+- Ventilate well, or eat outside. Never use a charcoal barbecue indoors.
+
+## And what about idols?
+
+You often read that some diet is "the idols' secret". We would rather not pass on those recipes: [several artists have described](art:darkside) what deprivation cost them. Their best advice is short: eat.
+
+Korean barbecue is not a diet, it is better than that. It is a way of being at the table. For recipes and side dishes, head to [our hansik guide](art:food). So, marinated beef or grilled mushrooms?
+#faq
+? Is Korean BBQ fattening?
+= Not in itself. It depends on the cuts, the quantities, the sauces and the alcohol. With plenty of vegetables, the meal can be balanced.
+? What is the leanest meat for Korean BBQ?
+= Chicken breast and seafood, followed by lean beef cuts such as rump.
+? Does kimchi make you lose weight?
+= No food makes you lose weight on its own. Some studies observe modest effects, others none. It is low in calories but fairly salty.
+? What can I eat instead of rice?
+= Lettuce or perilla leaves, as ssam. You can also simply keep a small portion of rice.
+#src
+News-Medical — fermented kimchi, a clinical trial | https://www.news-medical.net/news/20241122/Fermented-kimchi-may-help-combat-obesity-by-regulating-gut-microbiota.aspx
+Medical News Today — what we know about kimchi | https://www.medicalnewstoday.com/amp/articles/three-servings-of-kimchi-per-day-may-lower-obesity-risk

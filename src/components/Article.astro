@@ -1,0 +1,30 @@
+---
+import Card from './Card.astro'; import Faq from './Faq.astro'; import Comments from './Comments.astro'; import Share from './Share.astro'; import Crumbs from './Crumbs.astro';
+import { abs, fdate, inline, picture, related } from '../lib/content.mjs';
+import { CATS, UPDATED } from '../data/registry.mjs';
+import { t } from '../data/ui.mjs';
+const { page, a } = Astro.props, { lang } = page, u = t(lang), c = CATS[a.cat];
+const img = abs(`/img/${a.cover}.jpg`), rel = related(a.key, lang);
+---
+<article class="art" data-cat={a.cat}>
+  <header class="ah"><span class="ah-ko" lang="ko" aria-hidden="true">{c.ko}</span>
+    <div class="wrap ah-in">
+      <div class="ah-tx"><Crumbs page={page} a={a} /><h1>{a.h1}</h1><p class="ah-l" set:html={inline(a.lead, lang)} />
+        <p class="ah-m">{u.by}<br />{u.published} <time datetime={a.date}>{fdate(a.date, lang)}</time> · {u.updated} <time datetime={UPDATED}>{fdate(UPDATED, lang)}</time> · {a.minutes} {u.read}</p></div>
+      <div class="ah-img" set:html={picture(a.cover, lang, { sizes: '(min-width: 900px) 44vw, 100vw', eager: true })} />
+    </div>
+  </header>
+  <div class="wrap ab">
+    <aside class="ab-side"><details class="toc" open><summary>{u.toc}</summary><nav aria-label={u.toc}><ol>{a.toc.map((h) => <li><a href={'#' + h.id} set:html={h.text} /></li>)}{a.faq.length > 0 && <li><a href="#faq">{u.faq}</a></li>}</ol></nav></details></aside>
+    <div class="ab-main">
+      <section class="keys" aria-labelledby="keys"><h2 id="keys">{u.keys}</h2><ul>{a.keys.map((k) => <li set:html={k} />)}</ul></section>
+      {a.update && <p class="upd"><b>{u.updateNote}.</b> <Fragment set:html={inline(a.update, lang)} /></p>}
+      <div class="prose" set:html={a.html} />
+      <Faq faq={a.faq} lang={lang} />
+      <Share url={abs(a.url)} title={a.title} img={img} lang={lang} />
+      {a.sources.length > 0 && <section class="src" aria-labelledby="src"><h2 id="src">{u.sources}</h2><p>{u.sourcesNote}</p><ul>{a.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.label}</a></li>)}</ul></section>}
+    </div>
+  </div>
+</article>
+<section class="wrap sec" aria-labelledby="rel"><h2 id="rel" class="st">{u.related}</h2><div class="g3">{rel.map((r) => <Card a={r} />)}</div></section>
+<Comments lang={lang} page={a.key} subject={a.title} />

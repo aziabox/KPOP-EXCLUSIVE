@@ -1,0 +1,173 @@
+#title Mode coréenne : le guide K-fashion et streetwear
+#desc Volumes, matières, couleurs, marques et quartiers : le guide pratique de la mode coréenne pour adopter le style de Séoul au quotidien, sans se déguiser.
+#h1 Mode coréenne 2026 : le guide des tendances K-fashion et des silhouettes de Séoul
+#lead On reconnaît une tenue séoulite à ce qu'on ne sait pas dire tout de suite ce qui la rend juste. Un pantalon un peu plus large, une couleur en moins, une chaussure bien choisie. Voici la recette, pièce par pièce.
+#update Guide réécrit en décembre 2026, avec des tenues concrètes et des adresses à Séoul.
+#key
+- Le principe de base : du volume, mais un seul à la fois.
+- La palette est sourde (beige, gris, marine, noir) avec un accent.
+- Le layering, l'art de superposer, compte plus que la marque.
+- À Séoul, on s'habille à Seongsu, Hannam et Hongdae.
+#body
+La **K-fashion** n'est pas un costume d'idole. C'est d'abord la façon dont une génération s'habille pour aller travailler, prendre un café et rentrer tard. Elle voyage bien, parce qu'elle repose sur des principes plutôt que sur des pièces introuvables.
+
+## Les quatre règles du style de Séoul
+
+### 1. Un volume à la fois
+
+Pull ample et pantalon droit, ou haut ajusté et pantalon large. Le déséquilibre est voulu, jamais total. C'est ce qui donne cette allure à la fois confortable et construite.
+
+### 2. Une palette calme, un accent
+
+Beige, gris, blanc cassé, marine. Puis une note : un sac rouge, une chaussette lilas, une maille vert pomme. Une seule.
+
+### 3. La matière avant le logo
+
+Laine brossée, coton épais, satin mat, denim brut. À couleur égale, deux textures différentes suffisent à rendre une tenue intéressante.
+
+### 4. La superposition
+
+T-shirt sous chemise, chemise sous gilet, gilet sous manteau. En Corée, où l'amplitude thermique est forte, le **layering** est une nécessité devenue une esthétique.
+
+![[selfie-rue|Le style coréen se porte au quotidien : simple, précis, un peu joueur.]]
+
+## Les pièces à avoir
+
+- **La maille oversize**, en beige ou gris chiné.
+- **Le cardigan court**, parfois brodé, porté seul ou ouvert.
+- **Le blazer ample**, qui remplace la veste ajustée.
+- **La chemise en coton épais**, plus longue que d'habitude.
+- **Le pantalon droit ou large**, à pinces ou en denim brut.
+- **La jupe midi plissée**, à associer à des baskets.
+- **Le trench ou le manteau long**, la pièce qui signe la silhouette.
+
+Aux pieds, des baskets rétro, des mocassins à semelle épaisse, ou des bottines à bout carré l'hiver.
+
+## Trois tenues à copier demain matin
+
+@table Occasion|Tenue|Le détail qui change tout
+Bureau|Blazer ample, t-shirt blanc, pantalon à pinces, mocassins|Une chaussette de couleur
+Week-end|Maille grise, jean brut large, baskets rétro|Une casquette unie
+Soirée|Haut en satin, jupe midi noire, bottines|Un seul bijou, mais visible
+@end
+
+## Et si je ne fais pas une taille coréenne ?
+
+Parlons franchement. Beaucoup de boutiques coréennes proposent encore une « taille unique » qui ne l'est pas. Les choses progressent, surtout en ligne, mais lentement. Notre conseil : comparez toujours les **mesures en centimètres** avec un vêtement que vous aimez, et souvenez-vous que le style coréen repose sur des coupes amples. Il se compose très bien avec des marques d'ici, dans toutes les tailles.
+
+## Où s'habiller à Séoul ?
+
+- **Seongsu-dong** : anciennes usines, boutiques éphémères, la grande adresse de Musinsa.
+- **Hannam-dong** : créateurs et boutiques épurées.
+- **Hongdae** : streetwear, friperies, petits prix.
+- **Dongdaemun** : temple de la mode ouvert tard dans la nuit.
+- **Garosu-gil**, à Sinsa : une promenade classique, plus calme qu'avant.
+
+En ligne, la plateforme **Musinsa** livre dans de nombreux pays. Pensez aux frais de douane avant de valider.
+
+## S'inspirer des idoles sans se déguiser
+
+Les tenues de scène sont faites pour être vues de très loin. Regardez plutôt les photos d'aéroport : c'est là que l'on trouve les vraies idées. Prenez un élément, pas l'ensemble. La veste, ou les chaussures, ou la couleur.
+
+Pour aller plus loin, notre dossier sur [les dix tendances de Séoul](art:ktrends) détaille chaque esthétique, du gorpcore au monochrome.
+
+Au fond, la leçon de la mode coréenne est assez rassurante : l'important n'est pas d'acheter plus, mais de mieux doser. Quelle est la pièce de votre armoire que vous ne quittez jamais ?
+#faq
+? Comment s'habiller à la coréenne au quotidien ?
+= Choisissez une seule pièce ample, une palette de deux ou trois couleurs neutres, et soignez les chaussures. Ajoutez une couche plutôt qu'un accessoire.
+? Quelle marque coréenne découvrir en premier ?
+= La plateforme Musinsa en réunit des centaines. Gentle Monster, pour les lunettes, et Ader Error, pour le streetwear, comptent parmi les plus connues à l'étranger.
+? Comment choisir sa taille sur un site coréen ?
+= Fiez-vous aux mesures en centimètres, pas aux lettres. Comparez-les avec un vêtement qui vous va bien.
+? La mode coréenne est-elle mixte ?
+= Souvent, oui. Les coupes amples et les palettes neutres se prêtent très bien à un vestiaire partagé.
+#src
+Guide Michelin — les quartiers de la mode à Séoul | https://guide.michelin.com/hk/en/article/travel/the-ultimate-guide-to-seoul-s-fashion-districts---part-1-gangnam-and-seongsu
+nss magazine — le street style de la Seoul Fashion Week | https://www.nssmag.com/en/fashion/44219/seoul-fashion-week-street-style-fw26-best-looks
+=====EN
+#title Korean Fashion 2026: K-Fashion and Streetwear Guide
+#desc Volume, fabrics, colours, brands and districts: a practical guide to Korean fashion, so you can wear Seoul style every day without playing dress-up.
+#h1 Korean fashion 2026: a guide to K-fashion trends and Seoul silhouettes
+#lead You can tell a Seoul outfit because you can't immediately say what makes it right. Trousers a touch wider, one colour fewer, a well-chosen shoe. Here is the recipe, piece by piece.
+#update Guide rewritten in December 2026, with real outfits and addresses in Seoul.
+#key
+- The basic principle: volume, but only one at a time.
+- The palette is muted (beige, grey, navy, black) with a single accent.
+- Layering matters more than labels.
+- In Seoul, people shop in Seongsu, Hannam and Hongdae.
+#body
+**K-fashion** is not an idol costume. First and foremost, it is how a generation dresses to go to work, have a coffee and come home late. It travels well because it relies on principles rather than impossible-to-find pieces.
+
+## The four rules of Seoul style
+
+### 1. One volume at a time
+
+A roomy jumper with straight trousers, or a fitted top with wide ones. The imbalance is deliberate, never total. That is what creates a look both comfortable and constructed.
+
+### 2. A quiet palette, one accent
+
+Beige, grey, off-white, navy. Then a note: a red bag, a lilac sock, an apple-green knit. Just one.
+
+### 3. Fabric before logo
+
+Brushed wool, heavy cotton, matte satin, raw denim. In the same colour, two different textures are enough to make an outfit interesting.
+
+### 4. Layering
+
+T-shirt under shirt, shirt under vest, vest under coat. In Korea, where temperatures swing widely, **layering** is a necessity that became an aesthetic.
+
+![[selfie-rue|Korean style is made for every day: simple, precise, a little playful.]]
+
+## The pieces to own
+
+- **An oversized knit**, in beige or marl grey.
+- **A cropped cardigan**, sometimes embroidered, worn alone or open.
+- **A roomy blazer**, replacing the fitted jacket.
+- **A heavy cotton shirt**, longer than usual.
+- **Straight or wide trousers**, pleated or in raw denim.
+- **A pleated midi skirt**, to wear with trainers.
+- **A trench or long coat**, the piece that signs the silhouette.
+
+On your feet: retro trainers, chunky loafers or square-toed boots in winter.
+
+## Three outfits to copy tomorrow morning
+
+@table Occasion|Outfit|The detail that changes everything
+Office|Roomy blazer, white T-shirt, pleated trousers, loafers|A coloured sock
+Weekend|Grey knit, wide raw jeans, retro trainers|A plain cap
+Evening|Satin top, black midi skirt, boots|One piece of jewellery, but a visible one
+@end
+
+## What if I'm not a Korean size?
+
+Let's be frank. Many Korean shops still sell a "one size" that isn't. Things are improving, especially online, but slowly. Our advice: always compare the **measurements in centimetres** with a garment you love, and remember that Korean style is built on generous cuts. It works beautifully with brands from home, in every size.
+
+## Where to shop in Seoul
+
+- **Seongsu-dong**: former factories, pop-ups and Musinsa's flagship.
+- **Hannam-dong**: designers and pared-back boutiques.
+- **Hongdae**: streetwear, vintage shops, low prices.
+- **Dongdaemun**: a temple of fashion open late into the night.
+- **Garosu-gil**, in Sinsa: a classic stroll, quieter than it used to be.
+
+Online, the **Musinsa** platform ships to many countries. Remember customs fees before you check out.
+
+## Taking cues from idols without dressing up
+
+Stage outfits are made to be seen from very far away. Look at airport photos instead: that is where the real ideas are. Take one element, not the whole. The jacket, or the shoes, or the colour.
+
+To go further, our feature on [Seoul's ten trends](art:ktrends) details each aesthetic, from gorpcore to monochrome.
+
+In the end, the lesson of Korean fashion is rather reassuring: what matters is not buying more, but getting the balance right. Which piece in your wardrobe do you never leave behind?
+#faq
+? How do I dress in Korean style every day?
+= Choose a single oversized piece, a palette of two or three neutral colours and good shoes. Add a layer rather than an accessory.
+? Which Korean brand should I discover first?
+= The Musinsa platform gathers hundreds. Gentle Monster, for eyewear, and Ader Error, for streetwear, are among the best known abroad.
+? How do I choose my size on a Korean site?
+= Trust the measurements in centimetres, not the letters. Compare them with a garment that fits you well.
+? Is Korean fashion unisex?
+= Often, yes. Roomy cuts and neutral palettes lend themselves to a shared wardrobe.
+#src
+Michelin Guide — Seoul's fashion districts | https://guide.michelin.com/hk/en/article/travel/the-ultimate-guide-to-seoul-s-fashion-districts---part-1-gangnam-and-seongsu
+nss magazine — street style at Seoul Fashion Week | https://www.nssmag.com/en/fashion/44219/seoul-fashion-week-street-style-fw26-best-looks

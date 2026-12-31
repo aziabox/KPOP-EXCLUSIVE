@@ -1,0 +1,119 @@
+# original (préfixe suffisant) | nom public | texte alternatif FR | texte alternatif EN
+capture-daa-c-cran-2026-04-02-072120|bts-gwanghwamun-seoul|Les sept membres de BTS en tenues noires devant la porte Gwanghwamun illuminée, à Séoul|The seven members of BTS in black outfits in front of the illuminated Gwanghwamun gate in Seoul
+capture-daa-c-cran-2026-04-02-072522|bts-arirang-visuel|BTS en costume sombre avec le logo rouge de l’album ARIRANG au premier plan|BTS in dark suits with the red ARIRANG album logo in the foreground
+capture-daa-c-cran-2026-04-03-105415|meilleurs-dramas-coreens|Montage de portraits d’acteurs de dramas coréens avec la mention « Best Dramas »|Collage of Korean drama actors with the words “Best Dramas”
+capture-daa-c-cran-2026-04-03-105647|affiches-k-dramas-2026|Dix affiches de K-dramas sortis en 2026, dont Goldland et If Wishes Could Kill|Ten posters of 2026 K-dramas, including Gold Land and If Wishes Could Kill
+capture-daa-c-cran-2026-04-10-102149|netflix-k-content-2026|Visuel Netflix « 2026 K-Content » réunissant les programmes coréens de l’année|Netflix “2026 K-Content” visual bringing together the year’s Korean titles
+capture-daa-c-cran-2026-04-11-105807|street-style-seoul|Trois jeunes femmes en tenues street style devant un bâtiment contemporain à Séoul|Three young women in street-style outfits outside a contemporary building in Seoul
+capture-daa-c-cran-2026-04-11-110030|table-hansik-galbi-jjim|Marmite de bœuf mijoté aux légumes entourée de petits plats coréens banchan|Pot of braised beef and vegetables surrounded by Korean banchan side dishes
+capture-daa-c-cran-2026-04-11-161516|trio-acteurs-k-drama|Trois personnages d’un K-drama : un homme souriant, une femme en rouge un doigt sur les lèvres et un homme qui rit|Three K-drama characters: a smiling man, a woman in red with a finger to her lips and a laughing man
+capture-daa-c-cran-2026-04-11-211508|actrice-robe-scintillante|Une actrice de K-drama en robe scintillante au milieu d’une foule|A K-drama actress in a shimmering dress in the middle of a crowd
+capture-daa-c-cran-2026-04-13-124414|blackpink-tenues-noires|Les quatre membres de BLACKPINK en tenues noires sur fond gris|The four members of BLACKPINK in black outfits against a grey background
+capture-daa-c-cran-2026-04-13-124457|twice-red-whispers-2026|TWICE en rouge sur le visuel « Red Whispers » de ses Season’s Greetings 2026|TWICE dressed in red on the “Red Whispers” visual for their 2026 Season’s Greetings
+capture-daa-c-cran-2026-04-15-083806|bts-longue-table|Les membres de BTS assis côte à côte derrière une longue table drapée de noir|The members of BTS seated side by side at a long table draped in black
+capture-daa-c-cran-2026-04-15-084015|bts-gq|BTS photographié pour le magazine GQ devant un rideau métallique|BTS photographed for GQ magazine in front of a metal shutter
+capture-daa-c-cran-2026-04-15-111519|stray-kids-chapeaux-noirs|Les huit membres de Stray Kids en noir, certains coiffés de chapeaux, devant une paroi rocheuse|The eight members of Stray Kids in black, some wearing hats, in front of a rock face
+capture-daa-c-cran-2026-04-15-111550|stray-kids-fond-bleu|Portrait de groupe de Stray Kids en maillots de sport sur fond bleu étoilé|Group portrait of Stray Kids in sports jerseys against a starry blue background
+capture-daa-c-cran-2026-04-16-092321|if-wishes-could-kill-classe|Cinq lycéens en uniforme dans une salle de classe sombre, image de la série If Wishes Could Kill|Five uniformed students in a dark classroom, still from the series If Wishes Could Kill
+capture-daa-c-cran-2026-04-16-092423|legend-of-kitchen-soldier|Un cuisinier militaire en uniforme bleu dans une cuisine, visuel de The Legend of Kitchen Soldier|A military cook in a blue uniform in a kitchen, key visual for The Legend of Kitchen Soldier
+capture-daa-c-cran-2026-04-17-113229|groupes-k-pop-mosaique|Mosaïque de quatre groupes de K-pop : deux girl groups et deux boys bands|Grid of four K-pop acts: two girl groups and two boy groups
+capture-daa-c-cran-2026-04-17-113313|groupes-k-pop-six-photos|Mosaïque de six photos de groupes de K-pop masculins et féminins|Grid of six photos of male and female K-pop groups
+capture-daa-c-cran-2026-04-18-095217|k-fashion-trois-silhouettes|Trois silhouettes de mode coréenne : cardigan bleu, chemise à carreaux et haut noir portés avec des pantalons larges|Three Korean fashion looks: blue cardigan, checked shirt and black top worn with wide trousers
+capture-daa-c-cran-2026-04-18-100146|techwear-couple-seoul|Un homme et une femme en tenues techwear noires à harnais utilitaires dans la rue|A man and a woman in black techwear with utility harnesses on the street
+capture-daa-c-cran-2026-04-18-194113|bts-concert-scene|BTS sur scène avec ses danseurs dans une lumière rouge|BTS on stage with dancers under red lights
+capture-daa-c-cran-2026-04-18-194214|girl-group-robes-blanches|Six chanteuses d’un girl group de K-pop en robes blanches dans un décor de colonnes antiques|Six members of a K-pop girl group in white dresses on a set of antique columns
+capture-daa-c-cran-2026-04-20-095759|newjeans-fond-lilas|Les cinq membres de NewJeans en noir et blanc sur fond lilas|The five members of NewJeans in black and white against a lilac background
+capture-daa-c-cran-2026-04-20-095829|newjeans-serre-tetes-blancs|NewJeans en tee-shirts blancs et serre-têtes devant un mur de verdure|NewJeans in white T-shirts and headbands in front of a leafy wall
+capture-daa-c-cran-2026-04-20-163636|tableau-hangul|Tableau des lettres de l’alphabet coréen hangul avec leur transcription latine|Chart of the Korean hangul alphabet with romanised transcriptions
+capture-daa-c-cran-2026-04-20-163702|hunminjeongeum|Page ancienne du Hunminjeongeum, texte fondateur de l’alphabet coréen|Historic page of the Hunminjeongeum, the founding text of the Korean alphabet
+capture-daa-c-cran-2026-04-20-195725|cortis-greengreen|Les cinq membres de CORTIS en vestes colorées sur fond vert|The five members of CORTIS in colourful jackets against a green background
+capture-daa-c-cran-2026-04-20-200025|cortis-sur-scene|CORTIS en pleine chorégraphie sur scène|CORTIS mid-choreography on stage
+capture-daa-c-cran-2026-04-21-080231|bang-si-hyuk-hybe-pupitre|Bang Si-hyuk au pupitre sur une scène aux couleurs de HYBE|Bang Si-hyuk at a lectern on a HYBE-branded stage
+capture-daa-c-cran-2026-04-21-080949|bang-si-hyuk-portrait|Portrait de Bang Si-hyuk, président de HYBE, avec des lunettes rondes|Portrait of HYBE chairman Bang Si-hyuk wearing round glasses
+capture-daa-c-cran-2026-04-21-143005|hwasa-portrait|Portrait de Hwasa cheveux courts, visuel de So Cute|Portrait of Hwasa with short hair, visual for So Cute
+capture-daa-c-cran-2026-04-21-143045|hwasa-so-cute|Hwasa au micro devant les lettres roses « So Cute »|Hwasa holding a microphone in front of pink “So Cute” lettering
+capture-daa-c-cran-2026-04-22-084519|aespa-concert|Les quatre membres d’aespa en noir sur une scène de concert|The four members of aespa in black on a concert stage
+capture-daa-c-cran-2026-04-22-084550|aespa-tour-affiche|Affiche officielle de la tournée aespa 2026-27 avec la liste des villes et des dates|Official poster for aespa’s 2026-27 tour listing cities and dates
+capture-daa-c-cran-2026-04-23-165738|sirens-kiss-banniere|Visuel de Siren’s Kiss : une femme en robe de dentelle assise devant un tableau|Siren’s Kiss key art: a woman in a lace dress seated in front of a painting
+capture-daa-c-cran-2026-04-23-165807|sirens-kiss-duo|Les deux personnages principaux de Siren’s Kiss, elle de dos en robe noire, lui en costume|The two leads of Siren’s Kiss, she in a backless black dress, he in a suit
+capture-daa-c-cran-2026-04-23-171208|sirens-kiss-rouge|Le duo de Siren’s Kiss dos à dos sur fond rouge|The Siren’s Kiss leads back to back against a red background
+capture-daa-c-cran-2026-04-23-171248|spring-fever|Affiche de Spring Fever : une femme sur le dos d’un homme, sous un ciel bleu|Spring Fever poster: a woman riding on a man’s back under a blue sky
+capture-daa-c-cran-2026-04-23-171323|absolute-value-of-romance|Affiche d’Absolute Value of Romance : une lycéenne et quatre hommes autour d’un ordinateur|Absolute Value of Romance poster: a schoolgirl and four men around a laptop
+capture-daa-c-cran-2026-04-23-171840|human-x-gumiho|Visuel de Human X Gumiho : une femme et un homme devant une ville nocturne et un renard spectral|Human X Gumiho visual: a woman and a man in front of a night-time city and a spectral fox
+capture-daa-c-cran-2026-04-23-174506|confidence-queen|Affiche de Confidence Queen : une femme un doigt sur les lèvres, encadrée par deux hommes|Confidence Queen poster: a woman with a finger to her lips, flanked by two men
+capture-daa-c-cran-2026-04-25-090628|sirens-kiss-affiche|Affiche verticale de Siren’s Kiss annonçant sa sortie le 2 mars sur Prime Video|Vertical Siren’s Kiss poster announcing its 2 March release on Prime Video
+capture-daa-c-cran-2026-04-25-093835|jungkook-costume-bordeaux|Jungkook en costume bordeaux sur fond gris|Jungkook in a burgundy suit against a grey background
+capture-daa-c-cran-2026-04-25-105206|blackpink-amazon-music|Visuel Amazon Music « [RE]Discover BLACKPINK »|Amazon Music “[RE]Discover BLACKPINK” visual
+capture-daa-c-cran-2026-04-25-182042|jungkook-disquaire|Jungkook en denim clair, assis dans un magasin de disques|Jungkook in light denim, sitting in a record shop
+capture-daa-c-cran-2026-04-27-174507|soldats-coreens|Soldats sud-coréens en treillis alignés lors d’une démonstration|South Korean soldiers in fatigues lined up during a demonstration
+capture-daa-c-cran-2026-04-27-174625|lee-know-stray-kids|Portrait de Lee Know, membre de Stray Kids, en chemise à motifs bleus|Portrait of Stray Kids member Lee Know in a blue patterned shirt
+capture-daa-c-cran-2026-04-27-184437|idole-portrait-veste-noire|Portrait d’un chanteur de K-pop en veste noire sur fond gris clair|Portrait of a male K-pop singer in a black jacket against a light grey background
+capture-daa-c-cran-2026-04-27-185937|campagne-denim-noir-et-blanc|Photo de campagne en noir et blanc : une chanteuse de K-pop en veste en jean|Black-and-white campaign photo of a K-pop singer in a denim jacket
+capture-daa-c-cran-2026-04-28-135912|bts-costumes-gris|Les sept membres de BTS souriants en costume gris|The seven members of BTS smiling in grey suits
+capture-daa-c-cran-2026-04-28-140021|bts-cuir-noir|BTS en tenues de cuir noir devant un mur promotionnel|BTS in black leather outfits in front of a press wall
+capture-daa-c-cran-2026-04-29-180312|rumeurs-dating-montage|Montage de deux idoles lors d’événements presse encadrant une photo floue de fans|Composite of two idols at press events either side of a blurry fan-taken photo
+capture-daa-c-cran-2026-04-29-180506|hyuna-dawn|HyunA et DAWN posant l’un contre l’autre|HyunA and DAWN posing close together
+capture-daa-c-cran-2026-05-01-131729|girl-group-draps-blancs|Cinq chanteuses allongées parmi des draps blancs, photo de concept|Five singers lying among white sheets in a concept photo
+capture-daa-c-cran-2026-05-01-131807|meovv-photo-groupe|Photo de groupe de MEOVV en tenues noir et blanc|Group photo of MEOVV in black and white outfits
+capture_d_a-c-cran_2025-09-16|logo-kpop-exclusive|Logo historique de Kpop Exclusive : une note de musique dorée dans un cercle bleu nuit|Original Kpop Exclusive logo: a gold music note inside a navy circle
+capture_d_a-c-cran_2026-04-02_075350|logo-arirang|Logo rouge en trois cercles de l’album ARIRANG de BTS|Red three-circle logo of BTS’s album ARIRANG
+capture_d_a-c-cran_2026-04-02_091517|taegukgi|Le Taegukgi, drapeau de la Corée du Sud|The Taegukgi, the flag of South Korea
+denim|k-fashion-denim|Une jeune femme en ensemble tout denim dans un café|A young woman in a full denim outfit in a café
+doll|charms-peluches-sac|Porte-clés peluches colorés accrochés à un sac|Colourful plush charms hanging from a bag
+gorpcore|k-fashion-gorpcore|Cinq silhouettes gorpcore : vestes techniques, polaires et pantalons amples|Five gorpcore looks: technical jackets, fleeces and loose trousers
+gyeongui|gyeongui-line-forest-park|La coulée verte de la ligne Gyeongui à Séoul, bordée d’arbres d’automne|Gyeongui Line Forest Park in Seoul, lined with autumn trees
+idole-academy|k-fashion-uniforme-ecole|Huit chanteuses d’un girl group en uniformes d’inspiration scolaire|Eight members of a girl group in school-inspired uniforms
+maximalisme|k-fashion-maximalisme|Final de défilé avec des silhouettes colorées et superposées|Runway finale with colourful, layered looks
+monochrome|k-fashion-monochrome|Une femme en ensemble crème monochrome devant un miroir|A woman in a monochrome cream outfit in front of a mirror
+mullae-dong|mullae-dong|Une rue de Mullae-dong bordée d’anciens ateliers devenus restaurants|A Mullae-dong street lined with former workshops turned restaurants
+oversize|k-fashion-oversize|Deux femmes en pull et veste en jean oversize|Two women in an oversized sweater and denim jacket
+petit-paris|seorae-maeul-petit-paris|La façade d’une boulangerie Paris Croissant à Séoul|The front of a Paris Croissant bakery in Seoul
+photo-1477144281006|mode-coreenne-mur-beton|Une femme en robe prune devant un mur de béton|A woman in a plum dress in front of a concrete wall
+photo-1498654896293|bibimbap-et-banchan|Un bibimbap en bol de pierre entouré de banchan, vu du dessus|Stone-bowl bibimbap surrounded by banchan, seen from above
+photo-1506816561089|seoul-coucher-de-soleil|Vue sur les immeubles de Séoul au coucher du soleil|View over Seoul’s buildings at sunset
+photo-1517154421773|rue-enseignes-seoul|Une rue de Séoul couverte d’enseignes en coréen au crépuscule|A Seoul street covered in Korean signs at dusk
+photo-1525762867061|myeongdong-nuit|Une rue commerçante de Séoul la nuit, enseignes allumées|A Seoul shopping street at night with glowing signs
+photo-1531591022136|architecture-metal|Façade métallique aux courbes sculpturales|Metal facade with sculptural curves
+photo-1532547616536|architecture-interieur|Intérieur de béton courbe éclairé par une verrière|Curved concrete interior lit by a glass roof
+photo-1533577116850|ruelle-neon-seoul|Ruelle de Séoul baignée de néons verts la nuit|Seoul alley bathed in green neon at night
+photo-1535189043414|bukchon-hanok-village|Ruelle en pente bordée de maisons hanok à Bukchon, avec Séoul en arrière-plan|Sloping lane lined with hanok houses in Bukchon, with Seoul in the background
+photo-1537365587684|danse-sur-scene|Un groupe de danse en répétition sur scène|A dance crew rehearsing on stage
+photo-1539571696357|portrait-chapeau|Portrait d’un homme portant un chapeau noir|Portrait of a man wearing a black hat
+photo-1540483761890|seoul-nuit-tour-n|Avenue de Séoul la nuit avec la tour N au loin|Seoul avenue at night with N Seoul Tower in the distance
+photo-1542435503|bureau-carnet|Clavier, carnet, stylos et lunettes sur un bureau blanc|Keyboard, notebook, pens and glasses on a white desk
+photo-1542977466|lanternes-blanches|Un plafond de lanternes blanches portant des inscriptions en coréen|A ceiling of white lanterns with Korean inscriptions
+photo-1546874177|seoul-namsan-crepuscule|Séoul et la tour N sur le mont Namsan au crépuscule|Seoul and N Seoul Tower on Mount Namsan at dusk
+photo-1546961329|portrait-veste-jean|Portrait d’une femme souriante en veste en jean|Portrait of a smiling woman in a denim jacket
+photo-1554296759|neon-hangul|Texte en coréen en néons rose et bleu sur fond noir|Korean text in pink and blue neon on a black background
+photo-1560169897|television-telecommande|Une télécommande pointée vers un écran de télévision|A remote control pointed at a television screen
+photo-1566705474094|barbecue-coreen-table|Table de barbecue coréen avec grill, viandes et bol de nouilles froides|Korean barbecue table with grill, meats and a bowl of cold noodles
+photo-1567532939604|portrait-col-noir|Portrait d’une femme souriante en haut noir|Portrait of a smiling woman in a black top
+photo-1570365473297|marche-gwangjang|Un marché couvert de Séoul le soir, comptoirs de street food éclairés|A covered market in Seoul in the evening, with lit street-food counters
+photo-1574258170609|danse-du-sabre|Une artiste en costume traditionnel coréen exécute une danse du sabre|A performer in traditional Korean dress doing a sword dance
+photo-1582610285985|portrait-cheveux-longs|Portrait d’une femme aux longs cheveux clairs|Portrait of a woman with long fair hair
+photo-1583133010801|pavillon-cloche-coreenne|Un pavillon coréen traditionnel abritant une grande cloche|A traditional Korean pavilion housing a large bell
+photo-1587560699334|bureau-ordinateur|Ordinateur portable et téléphone sur un bureau noir|Laptop and phone on a black desk
+photo-1591520284162|haedong-yonggungsa-busan|Le temple Haedong Yonggungsa face à la mer, à Busan|Haedong Yonggungsa temple facing the sea in Busan
+photo-1596526131083|application-mail|Icône d’application de messagerie sur un écran de téléphone|Mail app icon on a phone screen
+photo-1597552661064|lanternes-seoul|Lanternes lumineuses formant le mot SEOUL la nuit|Illuminated lanterns spelling SEOUL at night
+photo-1601621915196|cheonggyecheon|Le ruisseau Cheonggyecheon au centre de Séoul en fin de journée|Cheonggyecheon stream in central Seoul late in the day
+photo-1619179834700|drapeaux-coreens|Deux drapeaux sud-coréens accrochés à un lampadaire|Two South Korean flags on a lamp post
+photo-1629642621587|restaurant-neon-seoul|Un petit restaurant de Séoul aux enseignes orange, clients attablés|A small Seoul restaurant with orange signs and diners inside
+photo-1632558610168|barbecue-coreen-grill|Viande qui grille sur une plaque de barbecue coréen|Meat sizzling on a Korean barbecue grill
+photo-1655794833185|squid-game-logo|Le titre coréen de Squid Game en lettres roses et blanches|The Korean title of Squid Game in pink and white lettering
+photo-1659243485550|squid-game-poupee|La poupée géante de Squid Game sous un ciel bleu|The giant Squid Game doll under a blue sky
+photo-1661366394743|table-coreenne-vue-dessus|Table coréenne vue du dessus : poulet laqué, bibimbap, kimchi et banchan|Korean table seen from above: glazed chicken, bibimbap, kimchi and banchan
+photo-1671522635775|nouilles-ragout-epice|Des baguettes soulèvent des nouilles d’un ragoût coréen épicé|Chopsticks lifting noodles from a spicy Korean stew
+photo-1671522636199|tteokbokki-soju|Une marmite de tteokbokki et une bouteille de soju|A pot of tteokbokki with a bottle of soju
+photo-1699572583192|banchan-kimchi|Assortiment de banchan : kimchi, maïs, radis et légumes verts|Assorted banchan: kimchi, corn, radish and green vegetables
+photo-1707059951488|trois-amies-mode|Trois femmes en tenues claires et lunettes de soleil dans une ruelle|Three women in pale outfits and sunglasses in an alley
+photo-1734145286022|boutique-mode-coreenne|Une femme en cardigan gris et short dans une boutique de vêtements|A woman in a grey cardigan and shorts in a clothing boutique
+photo-1775405921815|selfie-rue|Deux femmes prennent un selfie dans la rue, photo en noir et blanc|Two women taking a selfie in the street, black and white
+retro|k-fashion-retro-hanok|Une jeune femme en gilet fleuri rétro dans une maison en bois|A young woman in a retro floral vest in a wooden house
+seonchon|seochon-marche|Une ruelle de marché à Seochon, bordée de restaurants|A market lane in Seochon lined with restaurants
+seoul-forteresse|forteresse-de-seoul|Les remparts de Séoul (Hanyangdoseong) et les collines boisées|The Seoul City Wall (Hanyangdoseong) and wooded hills
+ta-c-la|bts-costumes-noirs|Les sept membres de BTS en costume noir dans un décor de bois sombre|The seven members of BTS in black suits on a dark wooden set
+techwear|k-fashion-techwear|Trois silhouettes techwear à capuche, noires et grises|Three hooded techwear looks in black and grey
+the-birth|cortis-pre-debut|Les cinq membres de CORTIS assis devant un bâtiment|The five members of CORTIS sitting in front of a building
+the-debut|cortis-debut-desert|CORTIS dans un désert de sel, visuel Big Hit Music|CORTIS on a salt flat, BigHit Music visual
+y3k|k-fashion-y3k|Un girl group en tenues futuristes argentées et vinyle coloré|A girl group in futuristic silver and coloured vinyl outfits

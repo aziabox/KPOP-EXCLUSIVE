@@ -1,0 +1,147 @@
+#title Apprendre le coréen : pourquoi cette explosion mondiale ?
+#desc TOPIK record, Duolingo, K-pop et hangeul : pourquoi le coréen séduit le monde en 2026, les vrais chiffres et une méthode simple pour commencer.
+#h1 Le coréen : pourquoi cette explosion mondiale en 2026 ?
+#lead On commence par vouloir comprendre un refrain. Puis on lit une enseigne, on rit avant les sous-titres, et l'on réalise que l'on est en train d'apprendre une langue. Des centaines de milliers de personnes vivent la même histoire.
+#update Chiffres vérifiés en décembre 2026 ; les statistiques sans source de la première version ont été remplacées.
+#key
+- Plus de 566 000 candidats se sont inscrits au TOPIK en 2025, dans 94 pays, contre 329 000 environ en 2018.
+- Le coréen était la 6e langue la plus étudiée sur Duolingo dans le monde en 2025.
+- Le hangeul compte 24 lettres de base et s'apprend en quelques jours.
+- La culture populaire reste la première porte d'entrée.
+#body
+Est-ce la langue qui progresse le plus vite au monde ? Personne ne peut l'affirmer sérieusement : il n'existe pas de classement universel. Ce que l'on peut dire, chiffres à l'appui, c'est que peu de langues ont connu une telle trajectoire en si peu de temps.
+
+## Les chiffres qui racontent l'engouement
+
+- **TOPIK** : l'examen officiel a attiré plus de **566 000 candidats en 2025**. Hors de Corée, ils étaient 64 000 en 2020 et près de 280 000 en 2024.
+- **Duolingo** : le coréen s'est classé 6e langue la plus étudiée au monde en 2025.
+- **Instituts King Sejong** : environ 250 centres dans plus de 80 pays, avec des listes d'attente en Asie. L'objectif affiché est de 300 en 2027.
+
+![[hunminjeongeum|Le Hunminjeongeum, texte fondateur du hangeul, présenté au XVe siècle par le roi Sejong.]]
+
+## Pourquoi apprend-on le coréen ?
+
+### Pour entendre ce que l'on aime
+
+Les chansons de [BTS](art:bts-why), une réplique de drama, un direct improvisé sur Weverse : le coréen est l'une des rares langues que l'on choisit d'abord par affection. Cette motivation-là tient dans la durée, car elle se nourrit chaque jour.
+
+### Pour travailler et étudier
+
+Cosmétique, jeux vidéo, semi-conducteurs, tourisme : la Corée recrute et exporte. Les universités coréennes accueillent de plus en plus d'étudiants étrangers, qui doivent justifier d'un niveau de langue.
+
+### Parce que l'alphabet est accueillant
+
+Le **hangeul** a été créé au XVe siècle, sous le roi Sejong, pour que tout le monde puisse lire. Quatorze consonnes, dix voyelles, et une idée magnifique : la forme de certaines consonnes imite la position de la bouche qui les prononce. On sait déchiffrer en un week-end. Comprendre, évidemment, demande plus de temps.
+
+## Le coréen est-il difficile ?
+
+Soyons honnêtes. L'alphabet est un cadeau, la grammaire un marathon. Le verbe se place à la fin, les particules remplacent nos prépositions et le niveau de politesse change selon la personne à qui l'on parle. En revanche, il n'y a ni genre grammatical ni tons, contrairement au mandarin.
+
+## Commencer aujourd'hui : notre méthode en cinq étapes
+
+1. **Semaine 1 : le hangeul.** Écrivez-le à la main, en lisant des noms d'artistes. 방탄소년단, c'est Bangtan Sonyeondan, BTS.
+2. **Semaines 2 à 4 : cinquante mots utiles.** Saluer, remercier, commander, compter.
+3. **Une chanson par mois.** Paroles en coréen, traduction à côté, et l'on chante.
+4. **Un drama en deux passages.** D'abord avec sous-titres français, puis une scène en coréen.
+5. **Quelqu'un à qui parler.** Cours, association, échange linguistique : c'est ce qui change tout.
+
+@table Coréen|Prononciation|Sens
+안녕하세요|annyeonghaseyo|Bonjour
+감사합니다|gamsahamnida|Merci
+사랑해요|saranghaeyo|Je vous aime / je t'aime (poli)
+화이팅|hwaiting|Courage !
+대박|daebak|Génial, incroyable
+@end
+
+## L'IA va-t-elle rendre les cours inutiles ?
+
+Les outils de traduction dépannent en voyage, et converser avec une application aide à oser parler. Mais une langue, c'est aussi une distance, un respect, un humour. Aucun traducteur ne rend tout à fait la différence entre un *hyung* lancé avec tendresse et le même mot dit froidement.
+
+Le coréen ne remplacera pas l'anglais, et ce n'est pas la question. Il a gagné autre chose : la place d'une langue que l'on apprend par plaisir. Et vous, quel a été votre premier mot ?
+#faq
+? Combien de temps faut-il pour apprendre le coréen ?
+= Le hangeul se lit en quelques jours. Une conversation simple demande souvent six mois à un an de pratique régulière. L'aisance prend plusieurs années.
+? Qu'est-ce que le TOPIK ?
+= Le Test of Proficiency in Korean, l'examen officiel de coréen langue étrangère. Il compte six niveaux et sert aux études comme à l'emploi.
+? Le coréen est-il plus facile que le japonais ou le chinois ?
+= L'écriture est nettement plus accessible. La grammaire est proche de celle du japonais, et il n'y a pas de tons comme en chinois.
+? Peut-on apprendre le coréen avec la K-pop ?
+= C'est une excellente source de vocabulaire, d'écoute et de motivation, à compléter par une méthode pour la grammaire.
+#src
+The Korea Times — le TOPIK se modernise | https://koreatimes.co.kr/southkorea/education/20260929/korea-turns-to-ai-to-modernize-topik-national-language-exam
+Asia Business Daily — les candidats hors de Corée | https://www.asiae.co.kr/en/article/2025100919593312696
+Asia Business Daily — la 6e langue au monde sur Duolingo | https://www.asiae.co.kr/en/article/2025120813084517391
+=====EN
+#title Learning Korean: Why the Global Explosion in 2026?
+#desc Record TOPIK numbers, Duolingo, K-pop and Hangeul: why Korean is winning over the world in 2026, the real figures and a simple way to start.
+#h1 Korean language: why the global explosion in 2026?
+#lead It starts with wanting to understand a chorus. Then you read a shop sign, laugh before the subtitles appear, and realise you are learning a language. Hundreds of thousands of people share the same story.
+#update Figures checked in December 2026; unsourced statistics from the first version have been replaced.
+#key
+- More than 566,000 people registered for the TOPIK exam in 2025 across 94 countries, up from about 329,000 in 2018.
+- Korean was the 6th most-studied language on Duolingo worldwide in 2025.
+- Hangeul has 24 basic letters and can be learned in a few days.
+- Popular culture remains the main way in.
+#body
+Is it the world's fastest-growing language? Nobody can seriously claim so: there is no universal ranking. What the figures do show is that few languages have come this far in so little time.
+
+## The numbers behind the enthusiasm
+
+- **TOPIK**: the official exam drew more than **566,000 applicants in 2025**. Outside Korea, there were 64,000 in 2020 and nearly 280,000 in 2024.
+- **Duolingo**: Korean ranked as the 6th most-studied language in the world in 2025.
+- **King Sejong Institutes**: around 250 centres in more than 80 countries, with waiting lists in Asia. The stated target is 300 by 2027.
+
+![[hunminjeongeum|The Hunminjeongeum, the founding text of Hangeul, introduced by King Sejong in the fifteenth century.]]
+
+## Why do people learn Korean?
+
+### To hear what they love
+
+[BTS](art:bts-why) songs, a line in a drama, an impromptu live on Weverse: Korean is one of the few languages people choose first out of affection. That kind of motivation lasts, because it is fed every day.
+
+### To work and study
+
+Cosmetics, video games, semiconductors, tourism: Korea hires and exports. Korean universities are welcoming more and more international students, who need to prove their language level.
+
+### Because the alphabet is welcoming
+
+**Hangeul** was created in the fifteenth century under King Sejong so that everyone could read. Fourteen consonants, ten vowels and one beautiful idea: some consonants are shaped like the mouth that pronounces them. You can decipher it in a weekend. Understanding, of course, takes longer.
+
+## Is Korean difficult?
+
+Let's be honest. The alphabet is a gift, the grammar a marathon. Verbs come at the end, particles do the work of prepositions and the level of politeness shifts depending on who you are talking to. On the other hand, there is no grammatical gender and there are no tones, unlike Mandarin.
+
+## Start today: our five-step method
+
+1. **Week 1: Hangeul.** Write it by hand while reading artists' names. 방탄소년단 is Bangtan Sonyeondan, BTS.
+2. **Weeks 2 to 4: fifty useful words.** Greet, thank, order, count.
+3. **One song a month.** Korean lyrics, a translation alongside, and sing.
+4. **One drama, two passes.** First with English subtitles, then a scene in Korean.
+5. **Someone to talk to.** A class, a club, a language exchange: this is what changes everything.
+
+@table Korean|Pronunciation|Meaning
+안녕하세요|annyeonghaseyo|Hello
+감사합니다|gamsahamnida|Thank you
+사랑해요|saranghaeyo|I love you (polite)
+화이팅|hwaiting|You can do it!
+대박|daebak|Awesome, amazing
+@end
+
+## Will AI make classes pointless?
+
+Translation tools help when you travel, and chatting with an app helps you find the nerve to speak. But a language is also distance, respect and humour. No translator fully conveys the difference between a *hyung* spoken with tenderness and the same word said coldly.
+
+Korean will not replace English, and that is not the point. It has won something else: a place among the languages people learn for pleasure. What was your first word?
+#faq
+? How long does it take to learn Korean?
+= You can read Hangeul in a few days. A simple conversation often takes six months to a year of regular practice. Fluency takes several years.
+? What is TOPIK?
+= The Test of Proficiency in Korean, the official exam for non-native speakers. It has six levels and is used for study and work.
+? Is Korean easier than Japanese or Chinese?
+= The writing system is far more accessible. The grammar is close to Japanese, and there are no tones as in Chinese.
+? Can you learn Korean with K-pop?
+= It is an excellent source of vocabulary, listening and motivation, best combined with a proper course for grammar.
+#src
+The Korea Times — modernising TOPIK | https://koreatimes.co.kr/southkorea/education/20260929/korea-turns-to-ai-to-modernize-topik-national-language-exam
+Asia Business Daily — applicants outside Korea | https://www.asiae.co.kr/en/article/2025100919593312696
+Asia Business Daily — 6th in the world on Duolingo | https://www.asiae.co.kr/en/article/2025120813084517391

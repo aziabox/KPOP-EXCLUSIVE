@@ -1,0 +1,6 @@
+---
+import { t } from '../data/ui.mjs';
+const { lang } = Astro.props;
+const words = ['케이팝 뉴스', '방탄소년단', '드라마 소식', '블랙핑크', '한국 패션', '스트레이 키즈', '한국 음식', '에스파', '세븐틴', '트렌드', '뉴진스', '트와이스', '엑소', '투모로우바이투게더', '아이브'];
+---
+<div class="ticker" lang="ko"><div class="ticker-t" aria-hidden="true">{[0, 1].map(() => <span>{words.map((w) => <i>{w}</i>)}</span>)}</div><button type="button" class="ticker-b" aria-pressed="false" aria-label={t(lang).tickerPause} lang={lang}></button></div>

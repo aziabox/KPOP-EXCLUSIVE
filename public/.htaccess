@@ -1,0 +1,52 @@
+# KpopExclusive : hébergement Hostinger (LiteSpeed / Apache)
+Options -Indexes -MultiViews
+DirectorySlash Off
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset utf-8
+AddType image/avif .avif
+AddType image/webp .webp
+AddType font/woff2 .woff2
+AddType application/manifest+json .webmanifest
+
+RewriteEngine On
+RewriteBase /
+# 1. Une seule adresse par page : https, sans www
+RewriteCond %{HTTP_HOST} ^www\.kpopexclusive\.com$ [NC]
+RewriteRule ^ https://kpopexclusive.com%{REQUEST_URI} [L,R=301,NE]
+RewriteCond %{HTTP_HOST} ^kpopexclusive\.com$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://kpopexclusive.com%{REQUEST_URI} [L,R=301,NE]
+# 2. Pas de barre finale (les anciennes adresses n'en ont pas)
+RewriteRule ^(.+)/$ /$1 [L,R=301,NE]
+# 3. Pas de .html visible
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^ / [L,R=301]
+RewriteCond %{THE_REQUEST} \s/(?!404)([^\s?]+)\.html[\s?]
+RewriteRule ^(.+)\.html$ /$1 [L,R=301,NE]
+# 4. /adresse est servie depuis adresse.html (y compris /en, qui est aussi un dossier)
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)$ /$1.html [L]
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 10 minutes"
+  ExpiresByType image/avif "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json application/xml application/rss+xml image/svg+xml text/plain
+</IfModule>
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>

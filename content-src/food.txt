@@ -1,0 +1,217 @@
+#title Cuisine coréenne : guide du hansik, recettes et secrets
+#desc Kimchi, bibimbap, barbecue, fermentation : le guide du hansik avec le placard de base, deux recettes faciles, un menu de la semaine et une FAQ.
+#h1 Cuisine coréenne 2026 : le guide complet du hansik, du kimchi au bibimbap
+#lead À la table coréenne, rien n'arrive seul. Un bol de riz, une soupe, et tout autour une constellation de petits plats que l'on partage. Voici de quoi comprendre cet art de vivre, et surtout de quoi passer en cuisine.
+#update Guide entièrement réécrit en décembre 2026 : les ingrédients sont corrigés, deux recettes ajoutées et les affirmations de santé nuancées.
+#key
+- Hansik signifie « cuisine coréenne » : riz, soupe et banchan partagés.
+- Trois pâtes fermentées forment la base : doenjang, gochujang et ganjang.
+- Le kimchi se prépare et se partage lors du gimjang, inscrit au patrimoine immatériel de l'UNESCO.
+- Six ingrédients suffisent pour commencer chez soi.
+#body
+Le mot **hansik** (한식) désigne la cuisine coréenne dans son ensemble. Elle repose sur une idée simple et belle : l'équilibre. Du chaud et du froid, du croquant et du fondant, du piquant et du doux, le tout dans le même repas.
+
+## Le secret : la fermentation
+
+En Corée, l'hiver est rude. Pendant des siècles, il a fallu conserver les légumes de l'automne jusqu'au printemps. De cette nécessité est née une palette de saveurs unique.
+
+- **Le doenjang** : pâte de soja fermentée, puissante et profonde.
+- **Le gochujang** : pâte de piment, riz gluant et soja, à la fois piquante et sucrée.
+- **Le ganjang** : la sauce soja coréenne.
+
+Ces trois condiments, les *jang*, sont à la cuisine coréenne ce que le bouillon, le beurre et le vin sont à la nôtre.
+
+## Le kimchi, bien plus qu'un accompagnement
+
+On compte plus d'une centaine de variétés de **kimchi**. Le plus connu se prépare avec du chou, du piment *gochugaru*, de l'ail, du gingembre et souvent de la sauce de poisson. En fin d'automne, familles et voisins se réunissent pour en préparer de grandes quantités : c'est le **gimjang**, inscrit au patrimoine culturel immatériel de l'UNESCO en 2013.
+
+![[banchan-kimchi|Kimchi et banchan : les petits plats qui font la grande table coréenne.]]
+
+### Est-ce bon pour la santé ?
+
+Le kimchi apporte des fibres et, lorsqu'il n'est pas cuit, des bactéries lactiques. Plusieurs essais cliniques ont observé des effets modestes sur la masse grasse ou la glycémie, d'autres n'ont rien constaté. C'est un aliment intéressant, pas un médicament. Il est aussi **salé** : en cas d'hypertension, on le savoure avec mesure.
+
+## Les plats à connaître absolument
+
+- **Bibimbap** : riz, légumes assaisonnés, œuf et gochujang, que l'on mélange énergiquement.
+- **Bulgogi** : fines tranches de bœuf marinées au soja et à la poire.
+- **Samgyeopsal** : poitrine de porc grillée à table. Notre [guide du barbecue coréen](art:bbq) vous dit tout.
+- **Tteokbokki** : gâteaux de riz moelleux en sauce piquante.
+- **Kimchi jjigae** : ragoût de kimchi, le plat du réconfort.
+- **Japchae** : vermicelles de patate douce sautés aux légumes.
+- **Samgyetang** : poulet farci au riz et au ginseng, que l'on mange, contre toute attente, au cœur de l'été.
+
+![[nouilles-ragout-epice|Nouilles et bouillon relevé : le goût des soirées d'hiver à Séoul.]]
+
+## Le placard coréen de base
+
+1. Gochujang (pâte de piment)
+2. Gochugaru (piment en flocons)
+3. Sauce soja
+4. Huile de sésame grillé
+5. Riz rond
+6. Kimchi, au rayon frais d'une épicerie asiatique
+
+Ail, gingembre, ciboule et graines de sésame complètent l'ensemble.
+
+## Recette 1 : le bibimbap du mardi soir
+
+**Pour 2 personnes, 30 minutes.**
+
+1. Faites cuire 150 g de riz rond.
+2. Faites revenir séparément une carotte et une courgette en julienne, quelques champignons et une poignée d'épinards. Une pincée de sel, un filet d'huile de sésame.
+3. Faites dorer 150 g de bœuf haché, ou de tofu, avec une cuillère de sauce soja et une demi-cuillère de sucre.
+4. Mélangez 2 cuillères à soupe de gochujang, 1 d'huile de sésame, 1 de vinaigre de riz et 1 de sucre.
+5. Dressez le riz, les légumes en quartiers, la viande et un œuf au plat. Ajoutez la sauce et mélangez tout.
+
+## Recette 2 : le kimchi jjigae sans stress
+
+**Pour 2 personnes, 25 minutes.**
+
+1. Faites revenir 100 g de poitrine de porc en morceaux.
+2. Ajoutez 200 g de kimchi bien fermenté et laissez-le colorer cinq minutes.
+3. Versez 50 cl d'eau et une cuillère de gochugaru. Laissez mijoter quinze minutes.
+4. Glissez 200 g de tofu en tranches et de la ciboule. Servez brûlant, avec du riz.
+
+Pour une version végétarienne, remplacez le porc par des champignons et choisissez un kimchi sans sauce de poisson.
+
+## Suggestions de menus pour votre semaine
+
+@table Jour|Déjeuner léger|Dîner convivial
+Lundi|Bibimbap aux légumes|Kimchi jjigae (ragoût de kimchi)
+Mercredi|Gimbap au thon|Bulgogi et riz noir
+Vendredi|Mandu (raviolis coréens)|Barbecue samgyeopsal
+Dimanche|Haemul pajeon (crêpe aux fruits de mer)|Samgyetang (poulet au ginseng)
+@end
+
+## À table, quelques gestes qui comptent
+
+- On attend que la personne la plus âgée commence.
+- On ne plante pas ses baguettes dans le riz, geste réservé aux rites funéraires.
+- On sert les autres avant soi, à deux mains.
+- On dit *jal meokgesseumnida* (« je vais bien manger ») avant, et *jal meogeosseumnida* après.
+
+Alors, bol qui pique ou bouillon qui console ? Dites-nous quel plat vous a fait aimer la Corée.
+#faq
+? Que veut dire hansik ?
+= Hansik signifie « cuisine coréenne ». Le mot désigne un repas construit autour du riz, d'une soupe et de petits plats partagés, les banchan.
+? La cuisine coréenne est-elle toujours épicée ?
+= Non. Bulgogi, japchae, samgyetang et gimbap ne piquent pas. On peut aussi réduire la quantité de gochujang.
+? Peut-on manger coréen quand on est végétarien ?
+= Oui : bibimbap sans viande, japchae, soupes au tofu. Attention à la sauce de poisson dans le kimchi et au bouillon d'anchois.
+? Combien de temps se conserve le kimchi ?
+= Plusieurs semaines, voire des mois au réfrigérateur. Il devient plus acide avec le temps : c'est le moment idéal pour le cuisiner.
+? Avec quoi remplacer la sauce gochujang ?
+= Rien ne l'égale tout à fait. En dépannage, mélangez du miso, un peu de piment et une touche de sucre.
+#src
+UNESCO — le gimjang au patrimoine immatériel | https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881
+News-Medical — kimchi fermenté et microbiote | https://www.news-medical.net/news/20241122/Fermented-kimchi-may-help-combat-obesity-by-regulating-gut-microbiota.aspx
+=====EN
+#title Korean Cuisine: Hansik Guide, Recipes and Secrets
+#desc Kimchi, bibimbap, barbecue, fermentation: a hansik guide with pantry basics, two easy recipes, a weekly menu and answers to common questions.
+#h1 Korean cuisine 2026: a complete guide to hansik, from kimchi to bibimbap
+#lead At a Korean table, nothing arrives alone. A bowl of rice, a soup and, all around, a constellation of small dishes to share. Here is what you need to understand this way of life and, above all, to get cooking.
+#update Guide completely rewritten in December 2026: ingredients corrected, two recipes added and health claims put into perspective.
+#key
+- Hansik means "Korean food": rice, soup and shared banchan.
+- Three fermented pastes and sauces form the base: doenjang, gochujang and ganjang.
+- Kimchi is made and shared during gimjang, listed by UNESCO as intangible heritage.
+- Six ingredients are enough to start at home.
+#body
+The word **hansik** (한식) covers Korean cooking as a whole. It rests on a simple, beautiful idea: balance. Hot and cold, crunchy and soft, spicy and mild, all within the same meal.
+
+## The secret: fermentation
+
+Korean winters are harsh. For centuries, autumn vegetables had to last until spring. Out of that necessity came a unique palette of flavours.
+
+- **Doenjang**: fermented soybean paste, powerful and deep.
+- **Gochujang**: chilli, glutinous rice and soybean paste, spicy and sweet at once.
+- **Ganjang**: Korean soy sauce.
+
+These three condiments, known as *jang*, are to Korean food what stock, butter and wine are to French cooking.
+
+## Kimchi, far more than a side dish
+
+There are more than a hundred varieties of **kimchi**. The best known uses cabbage, *gochugaru* chilli flakes, garlic, ginger and often fish sauce. In late autumn, families and neighbours gather to make large batches: this is **gimjang**, added to UNESCO's list of intangible cultural heritage in 2013.
+
+![[banchan-kimchi|Kimchi and banchan: the small dishes that make the great Korean table.]]
+
+### Is it good for you?
+
+Kimchi provides fibre and, when uncooked, lactic acid bacteria. Several clinical trials have observed modest effects on body fat or blood sugar; others found nothing. It is an interesting food, not a medicine. It is also **salty**: if you have high blood pressure, enjoy it in moderation.
+
+## Dishes you should know
+
+- **Bibimbap**: rice, seasoned vegetables, egg and gochujang, mixed with energy.
+- **Bulgogi**: thin slices of beef marinated in soy sauce and pear.
+- **Samgyeopsal**: pork belly grilled at the table. Our [Korean barbecue guide](art:bbq) explains everything.
+- **Tteokbokki**: chewy rice cakes in a spicy sauce.
+- **Kimchi jjigae**: kimchi stew, the ultimate comfort dish.
+- **Japchae**: sweet potato noodles stir-fried with vegetables.
+- **Samgyetang**: chicken stuffed with rice and ginseng, eaten, surprisingly, at the height of summer.
+
+![[nouilles-ragout-epice|Noodles and spicy broth: the taste of winter evenings in Seoul.]]
+
+## The basic Korean pantry
+
+1. Gochujang (chilli paste)
+2. Gochugaru (chilli flakes)
+3. Soy sauce
+4. Toasted sesame oil
+5. Short-grain rice
+6. Kimchi, from the chilled section of an Asian grocer
+
+Garlic, ginger, spring onions and sesame seeds complete the set.
+
+## Recipe 1: Tuesday-night bibimbap
+
+**Serves 2, 30 minutes.**
+
+1. Cook 150 g of short-grain rice.
+2. Separately stir-fry a julienned carrot and courgette, a few mushrooms and a handful of spinach. A pinch of salt, a drizzle of sesame oil.
+3. Brown 150 g of minced beef, or tofu, with a spoonful of soy sauce and half a spoonful of sugar.
+4. Mix 2 tablespoons of gochujang with 1 each of sesame oil, rice vinegar and sugar.
+5. Arrange the rice, vegetables in sections, meat and a fried egg. Add the sauce and mix everything together.
+
+## Recipe 2: stress-free kimchi jjigae
+
+**Serves 2, 25 minutes.**
+
+1. Fry 100 g of diced pork belly.
+2. Add 200 g of well-fermented kimchi and let it colour for five minutes.
+3. Pour in 500 ml of water with a spoonful of gochugaru. Simmer for fifteen minutes.
+4. Slip in 200 g of sliced tofu and some spring onion. Serve piping hot with rice.
+
+For a vegetarian version, swap the pork for mushrooms and choose kimchi made without fish sauce.
+
+## Weekly menu suggestions
+
+@table Day|Light lunch|Dinner to share
+Monday|Vegetable bibimbap|Kimchi jjigae (kimchi stew)
+Wednesday|Tuna gimbap|Bulgogi and black rice
+Friday|Mandu (Korean dumplings)|Samgyeopsal BBQ
+Sunday|Haemul pajeon (seafood pancake)|Samgyetang (ginseng chicken soup)
+@end
+
+## At the table: small gestures that matter
+
+- Wait for the eldest person to start.
+- Don't stand chopsticks upright in rice, a gesture tied to funeral rites.
+- Serve others before yourself, using both hands.
+- Say *jal meokgesseumnida* ("I will eat well") before, and *jal meogeosseumnida* after.
+
+So, a bowl that burns or a broth that consoles? Tell us which dish made you fall for Korea.
+#faq
+? What does hansik mean?
+= Hansik means "Korean food". It refers to a meal built around rice, a soup and small shared dishes called banchan.
+? Is Korean food always spicy?
+= No. Bulgogi, japchae, samgyetang and gimbap are not hot. You can also reduce the amount of gochujang.
+? Can vegetarians eat Korean food?
+= Yes: meat-free bibimbap, japchae, tofu soups. Watch out for fish sauce in kimchi and anchovy stock.
+? How long does kimchi keep?
+= Several weeks or even months in the fridge. It turns more sour over time, which is the ideal moment to cook with it.
+? What can I use instead of gochujang?
+= Nothing quite matches it. In a pinch, mix miso with a little chilli and a touch of sugar.
+#src
+UNESCO — gimjang as intangible heritage | https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-in-the-republic-of-korea-00881
+News-Medical — fermented kimchi and gut microbiota | https://www.news-medical.net/news/20241122/Fermented-kimchi-may-help-combat-obesity-by-regulating-gut-microbiota.aspx

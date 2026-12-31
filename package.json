@@ -1,0 +1,25 @@
+{
+  "name": "kpop-exclusive",
+  "type": "module",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "images": "node scripts/images.mjs",
+    "dev": "npm run images && astro dev",
+    "build": "npm run images && astro build",
+    "check": "node scripts/check.mjs",
+    "preview": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.3",
+    "@fontsource-variable/newsreader": "^6.0.3",
+    "@fontsource/black-han-sans": "^6.0.1",
+    "astro": "^7.5.5",
+    "js-yaml": "^5.6.2",
+    "marked": "^18.4.5",
+    "sharp": "^0.35.6"
+  }
+}

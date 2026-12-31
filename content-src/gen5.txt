@@ -1,0 +1,153 @@
+#title Qui domine la K-pop de 5e génération en 2026 ?
+#desc BABYMONSTER, TWS, NEXZ et l'ouragan CORTIS : chiffres vérifiés, points forts et verdict sur les groupes qui dominent vraiment la K-pop de 5e génération.
+#h1 Qui dominera vraiment la K-pop en 2026 ? La réponse n'est pas celle que vous croyez
+#lead En avril, trois noms revenaient partout : BABYMONSTER, TWS et NEXZ. L'année est passée, et un quatrième a bousculé tous les pronostics. Voici le vrai bilan de la cinquième génération, chiffres à l'appui.
+#update Publié en avril 2026 sous forme de pronostic, cet article est désormais un bilan. Les chiffres non vérifiables de la première version ont été retirés.
+#key
+- CORTIS est le groupe de l'année : 2,31 millions d'exemplaires en une semaine et un grand prix aux MAMA.
+- BABYMONSTER règne sur YouTube, avec plus de 10 milliards de vues cumulées.
+- TWS a signé son premier million avec NO TRAGEDY.
+- NEXZ construit sa force au Japon, avec une première tournée en arénas.
+#body
+On parle de **cinquième génération** pour les groupes apparus à partir de 2023 environ. La frontière est floue, mais l'esprit se reconnaît : des morceaux plus courts, des univers moins codés, une proximité immédiate avec le public. Restait à savoir qui sortirait du lot.
+
+## BABYMONSTER : les reines de l'écran
+
+@table Fiche|BABYMONSTER
+Agence|YG Entertainment
+Membres|Ruka, Pharita, Asa, Ahyeon, Rami, Rora, Chiquita
+Fandom|MONSTIEZ
+2026 en un disque|CHOOM, sorti le 4 mai
+@end
+
+Il y a peu de voix aussi puissantes dans cette génération. En septembre 2026, leur chaîne YouTube a dépassé les **10 milliards de vues**, plus vite qu'aucun autre girl group. YG tient là les héritières qu'il cherchait : du coffre, du rap, une présence scénique de vétéranes.
+
+## TWS : le coup de cœur du grand public
+
+@table Fiche|TWS
+Agence|Pledis Entertainment (HYBE)
+Membres|Shinyu, Dohoon, Youngjae, Hanjin, Jihoon, Kyungmin
+Fandom|42 (« sa-i »)
+2026 en un disque|NO TRAGEDY, sorti le 27 avril
+@end
+
+Avec « plot twist », TWS avait installé sa *boyhood pop*, fraîche et mélodique. **NO TRAGEDY** leur a offert leur premier million, avec 1,11 million d'exemplaires en une semaine. Un groupe qui grandit sans perdre le sourire.
+
+## NEXZ : la performance avant tout
+
+@table Fiche|NEXZ
+Agence|JYP Entertainment et Sony Music
+Membres|Tomoya, Yu, Haru, So Geon, Seita, Hyui, Yuki
+Fandom|NEX2Y
+2026 en un disque|Mmchk, sorti en avril
+@end
+
+Né de *Nizi Project Season 2*, NEXZ mise sur la danse et sur le Japon. Le mini-album « Mmchk » s'est vendu à environ 445 000 exemplaires en première semaine. Surtout, le groupe a donné sa **première tournée en arénas** : deux soirs au gymnase Yoyogi de Tokyo, devant 20 000 personnes au total, puis Osaka.
+
+![[groupes-k-pop-six-photos|La cinquième génération : des univers très différents, une même vitesse d'exécution.]]
+
+## CORTIS : la surprise que personne n'avait vue venir
+
+Et puis il y a **CORTIS**. Débuté en août 2025, le quintette de BIGHIT MUSIC a réalisé l'année que tous les autres visaient : 3e place du Billboard 200 avec *GREENGREEN*, plus de quatre millions d'exemplaires cumulés, chanson de l'année aux MAMA Awards avec « REDRED ». Le titre a aussi été le plus écouté de l'année sur Apple Music en Corée. Leur histoire complète est dans [notre portrait](art:cortis).
+
+## 4e contre 5e génération : ce qui change
+
+- **Le récit.** La quatrième génération a bâti des univers complexes, comme le Kwangya d'[aespa](art:aespa). La cinquième raconte plutôt le quotidien.
+- **Le format.** Les titres sont plus brefs et pensés pour vivre en vidéo courte.
+- **La vitesse.** Le premier million arrive désormais en un ou deux ans.
+- **Le contrôle.** CORTIS prouve que l'autoproduction n'est plus réservée aux groupes installés.
+
+## Notre verdict
+
+Si l'on ne regarde que les ventes et les trophées, **CORTIS remporte 2026**. Sur YouTube, BABYMONSTER reste hors d'atteinte. Pour l'affection du public coréen, TWS a sa place au premier rang. NEXZ joue une partie plus longue, avec le Japon comme base arrière.
+
+Voilà pourquoi la réponse n'est pas celle que l'on croyait : il n'y a pas un trône, mais plusieurs. Et vous, pour quel fandom bat votre cœur ?
+#faq
+? Quel est le meilleur groupe de K-pop de 5e génération en 2026 ?
+= En ventes et en récompenses, CORTIS domine l'année. BABYMONSTER est en tête sur YouTube et TWS a signé son premier million d'exemplaires.
+? Quels groupes font partie de la 5e génération ?
+= On y range généralement les groupes nés à partir de 2023, dont BABYMONSTER, TWS, NEXZ, ILLIT, RIIZE, BOYNEXTDOOR, ZEROBASEONE et CORTIS.
+? Quelle est la différence entre la 4e et la 5e génération ?
+= La 4e génération misait sur des univers narratifs complexes. La 5e privilégie des chansons courtes, un ton naturel et une forte présence en vidéo.
+#src
+Asia Business Daily — BABYMONSTER et les sorties de mai | https://www.asiae.co.kr/en/article/2026051821243416691
+Star News Korea — NEXZ au gymnase Yoyogi | https://www.starnewskorea.com/en/music/2026/06/04/2026060409053420213
+Asia Business Daily — les titres coréens les plus écoutés de l'année | https://view.asiae.co.kr/en/article/2026122403295861075
+Sports Kyunghyang — CORTIS aux MAMA 2026 | https://sports.khan.co.kr/en/article/202611220844007
+=====EN
+#title Who Really Dominates 5th Generation K-pop in 2026?
+#desc BABYMONSTER, TWS, NEXZ and the CORTIS whirlwind: checked figures, strengths and a verdict on who truly rules fifth-generation K-pop.
+#h1 Who will really dominate K-pop in 2026? The answer isn't what you think
+#lead In April, three names were everywhere: BABYMONSTER, TWS and NEXZ. The year has passed, and a fourth has upended every prediction. Here is how the fifth generation really fared, with numbers to back it up.
+#update Published in April 2026 as a forecast, this article is now a review of the year. Figures from the first version that could not be verified have been removed.
+#key
+- CORTIS are the group of the year: 2.31 million copies in a week and a grand prize at MAMA.
+- BABYMONSTER rule YouTube with more than 10 billion cumulative views.
+- TWS earned their first million-seller with NO TRAGEDY.
+- NEXZ are building strength in Japan, with a first arena tour.
+#body
+The **fifth generation** refers to groups that emerged from around 2023. The boundary is blurry, but the spirit is recognisable: shorter songs, less coded universes, instant closeness with the audience. The question was who would stand out.
+
+## BABYMONSTER: queens of the screen
+
+@table Profile|BABYMONSTER
+Agency|YG Entertainment
+Members|Ruka, Pharita, Asa, Ahyeon, Rami, Rora, Chiquita
+Fandom|MONSTIEZ
+2026 in one record|CHOOM, released on 4 May
+@end
+
+Few voices in this generation are as powerful. In September 2026, their YouTube channel passed **10 billion views**, faster than any other girl group. YG has found the heirs it was looking for: big voices, real rap and the stage presence of veterans.
+
+## TWS: the public's favourite
+
+@table Profile|TWS
+Agency|Pledis Entertainment (HYBE)
+Members|Shinyu, Dohoon, Youngjae, Hanjin, Jihoon, Kyungmin
+Fandom|42 ("sa-i")
+2026 in one record|NO TRAGEDY, released on 27 April
+@end
+
+With "plot twist", TWS introduced their fresh, melodic *boyhood pop*. **NO TRAGEDY** gave them a first million-seller, with 1.11 million copies in a week. A group growing up without losing its smile.
+
+## NEXZ: performance first
+
+@table Profile|NEXZ
+Agency|JYP Entertainment and Sony Music
+Members|Tomoya, Yu, Haru, So Geon, Seita, Hyui, Yuki
+Fandom|NEX2Y
+2026 in one record|Mmchk, released in April
+@end
+
+Born from *Nizi Project Season 2*, NEXZ bet on dance and on Japan. Their "Mmchk" mini album sold around 445,000 copies in its first week. More importantly, the group completed its **first arena tour**: two nights at Tokyo's Yoyogi National Gymnasium, drawing 20,000 people in total, followed by Osaka.
+
+![[groupes-k-pop-six-photos|The fifth generation: very different worlds, the same speed of execution.]]
+
+## CORTIS: the surprise nobody saw coming
+
+And then there is **CORTIS**. The BIGHIT MUSIC quintet, which debuted in August 2025, had the year everyone else was aiming for: No. 3 on the Billboard 200 with *GREENGREEN*, more than four million copies in total, and Song of the Year at the MAMA Awards for "REDRED". It was also the most-streamed song of the year on Apple Music in Korea. Their full story is in [our profile](art:cortis).
+
+## Fourth versus fifth generation: what changes
+
+- **Storytelling.** The fourth generation built complex universes, like [aespa](art:aespa)'s Kwangya. The fifth talks about everyday life.
+- **Format.** Songs are shorter and designed to live in short video.
+- **Speed.** The first million now arrives within a year or two.
+- **Control.** CORTIS prove that self-production is no longer reserved for established groups.
+
+## Our verdict
+
+On sales and trophies alone, **CORTIS win 2026**. On YouTube, BABYMONSTER remain out of reach. For the affection of the Korean public, TWS belong in the front row. NEXZ are playing a longer game, with Japan as home base.
+
+That is why the answer isn't what we thought: there isn't one throne but several. So which fandom does your heart beat for?
+#faq
+? Who is the best fifth-generation K-pop group in 2026?
+= In sales and awards, CORTIS lead the year. BABYMONSTER are ahead on YouTube, and TWS earned their first million-seller.
+? Which groups are fifth generation?
+= The label usually covers groups that debuted from 2023, including BABYMONSTER, TWS, NEXZ, ILLIT, RIIZE, BOYNEXTDOOR, ZEROBASEONE and CORTIS.
+? What is the difference between 4th and 5th generation K-pop?
+= The fourth generation relied on complex narrative universes. The fifth favours short songs, a natural tone and a strong video presence.
+#src
+Asia Business Daily — BABYMONSTER and the May releases | https://www.asiae.co.kr/en/article/2026051821243416691
+Star News Korea — NEXZ at Yoyogi | https://www.starnewskorea.com/en/music/2026/06/04/2026060409053420213
+Asia Business Daily — Korea's most-streamed songs of the year | https://view.asiae.co.kr/en/article/2026122403295861075
+Sports Kyunghyang — CORTIS at MAMA 2026 | https://sports.khan.co.kr/en/article/202611220844007
