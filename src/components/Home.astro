@@ -59,7 +59,7 @@ const latest = all(lang).slice(0, 6), w = u.weather;
   <div class="strip" tabindex="0" role="region" aria-label={h.seoul}>{SEOUL.map((s) => <figure><Fragment set:html={picture(s, lang, { sizes: '(min-width: 900px) 420px, 74vw' })} /><figcaption>{images[s][lang]}</figcaption></figure>)}</div>
 </section>
 <section class="wrap sec who" aria-labelledby="s-w">
-  <div class="who-l"><Fragment set:html={picture('logo-arirang', lang, { sizes: '260px' })} /><Fragment set:html={picture('taegukgi', lang, { sizes: '160px' })} /></div>
+  <div class="who-l"><picture><img src="/logo-512.png" alt="Logo KpopExclusive" width="512" height="512" loading="lazy" /></picture><Fragment set:html={picture('taegukgi', lang, { sizes: '160px' })} /></div>
   <div><h2 id="s-w" class="st">{h.aboutTitle}</h2><p>{h.aboutText}</p><a class="btn" href={PAGES.about[lang]}>{h.aboutCta}</a></div>
 </section>
 <Comments lang={lang} page="home" subject={u.home} />

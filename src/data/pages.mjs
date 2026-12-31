@@ -274,7 +274,7 @@ export const SIMPLE = {
 
 KpopExclusive suit l'actualité de la [K-pop](cat:kpop), les [K-dramas](cat:kdrama) à ne pas manquer, la [mode coréenne](cat:fashion), la [cuisine](cat:food) et les [tendances](cat:trends) venues de Séoul. Chaque article existe en français et en anglais, avec le même soin dans les deux langues.
 
-![[logo-arirang|Le logo d'origine de KpopExclusive, aux couleurs d'ARIRANG et de Séoul.]]
+![[logo-arirang|Les trois cercles rouges d'ARIRANG, l'album de BTS qui a marqué 2026.]]
 
 ## Notre façon de travailler
 
@@ -304,7 +304,7 @@ Label, marque, organisateur de concert ou créateur : pour toute collaboration l
 
 KpopExclusive covers [K-pop](cat:kpop) news, the [K-dramas](cat:kdrama) you shouldn't miss, [Korean fashion](cat:fashion), [food](cat:food) and the [trends](cat:trends) coming out of Seoul. Every article exists in French and in English, with the same care in both languages.
 
-![[logo-arirang|The original KpopExclusive logo, in the colours of ARIRANG and Seoul.]]
+![[logo-arirang|The three red circles of ARIRANG, the BTS album that marked 2026.]]
 
 ## How we work
 

@@ -4,7 +4,7 @@ import Logo from '../components/Logo.astro';
 import { t } from '../data/ui.mjs'; import { PAGES, CATS } from '../data/registry.mjs';
 ---
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Page introuvable / Page not found | KpopExclusive</title><meta name="robots" content="noindex" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /></head>
+<html lang="fr"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Page introuvable / Page not found | KpopExclusive</title><meta name="robots" content="noindex" /><link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png" /></head>
 <body class="nf"><main><Logo /><span class="nf-ko" lang="ko" aria-hidden="true">안녕</span>
   {['fr', 'en'].map((l, i) => { const H = i ? 'h2' : 'h1'; return <section lang={l}><H>{t(l).nfTitle}</H><p>{t(l).nfText}</p><p><a class="btn" href={PAGES.home[l]}>{t(l).nfHome}</a></p><p class="nf-l">{Object.values(CATS).map((c) => <a href={c.path[l]}>{c.name[l]}</a>)}</p></section>; })}
 </main></body></html>
