@@ -1,6 +1,6 @@
 ---
 import Card from './Card.astro'; import Faq from './Faq.astro'; import Comments from './Comments.astro'; import Share from './Share.astro'; import Crumbs from './Crumbs.astro';
-import { abs, fdate, inline, picture, related } from '../lib/content.mjs';
+import { abs, fdate, inline, nb, picture, related } from '../lib/content.mjs';
 import { CATS, UPDATED } from '../data/registry.mjs';
 import { t } from '../data/ui.mjs';
 const { page, a } = Astro.props, { lang } = page, u = t(lang), c = CATS[a.cat];
@@ -9,7 +9,7 @@ const img = abs(`/img/${a.cover}.jpg`), rel = related(a.key, lang);
 <article class="art" data-cat={a.cat}>
   <header class="ah"><span class="ah-ko" lang="ko" aria-hidden="true">{c.ko}</span>
     <div class="wrap ah-in">
-      <div class="ah-tx"><Crumbs page={page} a={a} /><h1>{a.h1}</h1><p class="ah-l" set:html={inline(a.lead, lang)} />
+      <div class="ah-tx"><Crumbs page={page} a={a} /><h1 set:html={nb(a.h1)} /><p class="ah-l" set:html={inline(a.lead, lang)} />
         <p class="ah-m">{u.by}<br />{u.published} <time datetime={a.date}>{fdate(a.date, lang)}</time> · {u.updated} <time datetime={UPDATED}>{fdate(UPDATED, lang)}</time> · {a.minutes} {u.read}</p></div>
       <div class="ah-img" set:html={picture(a.cover, lang, { sizes: '(min-width: 900px) 44vw, 100vw', eager: true })} />
     </div>

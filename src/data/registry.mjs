@@ -62,7 +62,7 @@ export const ARTISTS = [
   ['Jungkook', '정국', 'jungkook', 'jungkook-costume-bordeaux'],
   ['Stray Kids', '스트레이 키즈', 'straykids', 'stray-kids-fond-bleu'],
   ['BLACKPINK', '블랙핑크', 'girlgroups', 'blackpink-tenues-noires'],
-  ['aespa', '에스파', 'aespa', 'aespa-tour-affiche'],
+  ['aespa', '에스파', 'aespa', 'aespa-concert'],
   ['CORTIS', '코르티스', 'cortis', 'cortis-pre-debut'],
   ['NewJeans', '뉴진스', 'newjeans', 'newjeans-serre-tetes-blancs'],
   ['Hwasa', '화사', 'hwasa', 'hwasa-so-cute'],

@@ -1,9 +1,9 @@
 ---
 import Crumbs from './Crumbs.astro';
-import { picture } from '../lib/content.mjs'; import { t } from '../data/ui.mjs';
+import { nb, picture } from '../lib/content.mjs'; import { t } from '../data/ui.mjs';
 const { page, c, body } = Astro.props, { lang, type } = page, u = t(lang), f = c.form;
 ---
-<header class="sp-h"><div class="wrap"><Crumbs page={page} /><h1>{c.h1}</h1><p>{c.lead}</p></div></header>
+<header class="sp-h"><div class="wrap"><Crumbs page={page} /><h1 set:html={nb(c.h1)} /><p>{c.lead}</p></div></header>
 {type === 'contact' ? (
   <div class="wrap ct">
     <form class="form js-form" action="https://formspree.io/f/mvzvwgda" method="POST" data-ok={u.formOk} aria-labelledby="ct-t">

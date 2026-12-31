@@ -1,13 +1,13 @@
 ---
 import Card from './Card.astro'; import Faq from './Faq.astro'; import Comments from './Comments.astro'; import Ticker from './Ticker.astro'; import Crumbs from './Crumbs.astro';
-import { inCat, picture, byKey } from '../lib/content.mjs';
+import { inCat, nb, picture, byKey } from '../lib/content.mjs';
 import { ARTISTS, CATS } from '../data/registry.mjs';
 import { HOME } from '../data/pages.mjs';
 import images from '../data/images.generated.json';
 import { t } from '../data/ui.mjs';
 const { page, c, body, faq } = Astro.props, { lang, key } = page, list = inCat(key, lang);
 ---
-<header class="ch"><span class="ch-ko" lang="ko" aria-hidden="true">{CATS[key].ko}</span><div class="wrap"><Crumbs page={page} /><h1>{c.h1}</h1><p>{c.lead}</p></div></header>
+<header class="ch"><span class="ch-ko" lang="ko" aria-hidden="true">{CATS[key].ko}</span><div class="wrap"><Crumbs page={page} /><h1 set:html={nb(c.h1)} /><p>{c.lead}</p></div></header>
 {key === 'kpop' && <Ticker lang={lang} />}
 <section class="wrap sec" aria-labelledby="c-l"><h2 id="c-l" class="st">{HOME[lang].latest}</h2>
   <div class={`cg cg-${Math.min(list.length, 4)}`}>{list.map((a, i) => <Card a={a} size={i === 0 ? 'l' : 'm'} lead={i === 0} sizes={i === 0 ? '(min-width: 900px) 55vw, 92vw' : undefined} />)}</div>
@@ -15,5 +15,5 @@ const { page, c, body, faq } = Astro.props, { lang, key } = page, list = inCat(k
 {key === 'kpop' && <section class="artists" aria-labelledby="c-a"><div class="wrap"><h2 id="c-a" class="st">{HOME[lang].artists}</h2><ul>{ARTISTS.map(([n, ko, k, img]) => <li><a href={byKey[k].path[lang]}><Fragment set:html={picture(img, lang, { sizes: '(min-width: 900px) 24vw, 46vw', alt: '' })} /><span class="ar-n">{n}</span><span class="ar-ko" lang="ko" aria-hidden="true">{ko}</span></a></li>)}</ul></div></section>}
 <div class="wrap cat-body"><div class="prose" set:html={body.html} />
   <Faq faq={faq} lang={lang} /></div>
-{c.gallery && <section class="seoul" aria-labelledby="c-g"><header class="wrap sh"><h2 id="c-g" class="st">{c.galleryTitle}</h2></header><div class="strip" tabindex="0" role="region" aria-label={c.galleryTitle}>{c.gallery.map((s) => <figure><Fragment set:html={picture(s, lang, { sizes: '(min-width: 900px) 420px, 74vw' })} /><figcaption>{images[s][lang]}</figcaption></figure>)}</div></section>}
+{c.gallery && <section class="seoul"><header class="wrap sh"><h2 id="c-g" class="st">{c.galleryTitle}</h2></header><div class="strip" tabindex="0" role="region" aria-label={c.galleryTitle}>{c.gallery.map((s) => <figure><Fragment set:html={picture(s, lang, { sizes: '(min-width: 900px) 420px, 74vw' })} /><figcaption>{images[s][lang]}</figcaption></figure>)}</div></section>}
 <Comments lang={lang} page={key} subject={CATS[key].name[lang]} />

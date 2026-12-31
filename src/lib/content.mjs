@@ -11,13 +11,16 @@ export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
 
 /** Typographie : espaces insécables devant les signes doubles français, apostrophes courbes */
 export function typo(s, lang) {
-  s = s.replace(/(\p{L}|\d)'(?=\p{L}|\d)/gu, '$1’').replace(/(\p{L})'(?=[\s.,;:!?»)]|$)/gu, '$1’');
+  s = s.replace(/(\p{L}|\d)'(?=\p{L}|\d)/gu, '$1’').replace(/(\p{L})'(?=[\s.,;:!?»)\[*]|$)/gu, '$1’');
   if (lang === 'fr') s = s.replace(/« /g, '«\u00a0').replace(/ »/g, '\u00a0»').replace(/ ([!?;])/g, '\u202f$1').replace(/ :(?=\s|$)/g, '\u00a0:').replace(/ %/g, '\u00a0%').replace(/(\d) (?=\d{3}\b)/g, '$1\u202f').replace(/(\d) (?=millions?|milliards?|euros?|wons?|épisodes?)/g, '$1\u00a0');
   else s = s.replace(/"([^"\n]+)"/g, '“$1”');
   return s;
 }
 export const inline = (s, lang) => link(marked.parseInline(typo(s, lang)), lang);
 export const plain = (s) => s.replace(/<[^>]+>/g, '').replace(/[*_]/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+
+/** Titres : « K-pop » ne se coupe jamais au trait d'union */
+export const nb = (s) => esc(s).replace(/(?<!\p{L})(K-[\p{L}]+|self-produced)(?!\p{L})/gu, '<span class="nb">$1</span>');
 
 /** Liens art:clé / cat:clé / page:clé vers la bonne langue ; liens externes sécurisés */
 function link(html, lang) {
@@ -41,7 +44,7 @@ export const ogImage = (slug, lang) => ({ url: abs(`/img/${slug}.jpg`), w: image
 const slugify = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&\w+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export function youtube(id, title, lang, short) {
-  return `<div class="yt${short ? ' yt-short' : ''}" data-yt="${id}"><button type="button" aria-label="${esc(t(lang).playVideo)} : ${esc(title)}"><span class="yt-play" aria-hidden="true"></span><span class="yt-title">${esc(title)}</span><span class="yt-note">${t(lang).videoNote}</span></button></div>`
+  return `<div class="yt${short ? ' yt-short' : ''}" data-yt="${id}"><button type="button"><span class="yt-play" aria-hidden="true"></span><span class="vh">${esc(t(lang).playVideo)} : </span><span class="yt-title">${esc(title)}</span><span class="yt-note">${t(lang).videoNote}</span></button></div>`
     + `<p class="yt-link"><a href="https://www.youtube.com/${short ? 'shorts/' : 'watch?v='}${id}" target="_blank" rel="noopener">${t(lang).onYoutube}</a></p>`;
 }
 const AFF = {
@@ -77,7 +80,7 @@ export function renderBody(src, lang) {
     else out.push(l);
   }
   let html = link(marked.parse(typo(out.join('\n'), lang)), lang);
-  html = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, x) => { const id = slugify(plain(x)); toc.push({ id, text: plain(x) }); return `<h2 id="${id}">${x}</h2>`; });
+  html = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_, x) => { const id = slugify(plain(x)); toc.push({ id, text: plain(x) }); return `<h2 id="${id}">${x.replace(/(?<!\p{L})(K-\p{L}+)/gu, '<span class="nb">$1</span>')}</h2>`; });
   html = html.replace(/<p>%%B(\d+)%%<\/p>/g, (_, i) => blocks[i]);
   if (/%%B\d/.test(html)) throw new Error('Bloc non replacé');
   return { html, toc, used, videos };

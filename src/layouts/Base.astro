@@ -73,7 +73,7 @@ const cur = (p) => (p === path ? 'page' : undefined);
       <div class="top-tools">
         <button type="button" class="js-search" aria-haspopup="dialog" aria-label={u.search}><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500" /><path d="m15.500 15.500 5 5" /></svg></button>
         <div class="langs" role="group" aria-label={u.langLabel}>
-          {['fr', 'en'].map((l) => <a href={alt[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined} aria-label={t(l).langName}>{l.toUpperCase()}</a>)}
+          {['fr', 'en'].map((l) => <a href={alt[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined} aria-label={`${l.toUpperCase()} – ${t(l).langName}`}>{l.toUpperCase()}</a>)}
         </div>
       </div>
     </div>

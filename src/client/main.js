@@ -40,6 +40,7 @@ if (sd) {
     for (const [, a] of r) { const li = document.createElement('li'), l = document.createElement('a'), i = new Image(72, 54), s = document.createElement('span'); l.href = a.u; i.src = a.i; i.alt = ''; s.textContent = a.t; l.append(i, s); li.append(l); ul.append(li); }
   };
   inp.addEventListener('input', run);
+  inp.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.preventDefault(); sd.close(); } });
 }
 // Météo Séoul / Paris
 const wx = $('.js-wx');
